@@ -1,0 +1,2 @@
+
+console.log("%cDesign By EPBLOSSOM%c %chttps://epblossom.com", "background:#002fa7;font-size:12px;color:#fff;line-height: 3;padding:0 2%;font-weight:bold;", " font-size: 12px;background: url(https://epblossom.com/web/upload/2021_web/meta.jpg) 50% 50% / cover no-repeat;line-height: 3;background-color: rgb(0, 47, 167);padding: 0 55px;","color: #fff;font-weight: bold;font-size: 12px; margin:0 0 0 10px;") 

@@ -1,0 +1,1462 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "//www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!-- saved from url=(0052)https://en.eastern-edition.com/brand/philosophy.html -->
+<html xmlns="//www.w3.org/1999/xhtml" xml:lang="ko" lang="ko" style="--vh: 8.28px;"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script type="text/javascript" async="" src="./EASTERN EDITION_files/cfa.html"></script><script async="" src="./EASTERN EDITION_files/cfa.js.download" crossorigin="anonymous"></script><script async="" crossorigin="anonymous" src="./EASTERN EDITION_files/analytics.js.download"></script><script id="happytalkSDK" async="" src="./EASTERN EDITION_files/happytalk.chat.v2.min.js.download"></script><script async="" src="./EASTERN EDITION_files/jet.js.download"></script><script>(function(i, s, o, g, r) {
+    var a = s.createElement(o);
+    var m = s.getElementsByTagName(o)[0];
+    a.async = true;
+    a.src = g;
+    a.onload = function() {
+        if (i[r].init) {
+            i[r].init('https://js-error-tracer-api.cafe24.com', 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJlaWNoamF5LmNhZmUyNC5jb20iLCJhdWQiOiJqcy1lcnJvci10cmFjZXItYXBpLmNhZmUyNC5jb20iLCJtYWxsX2lkIjoiZWljaGpheSIsInNob3Bfbm8iOjIsInBhdGhfcm9sZSI6IkVUQyIsImxhbmd1YWdlX2NvZGUiOiJlbl9VUyIsImNvdW50cnlfY29kZSI6IktSIiwiaXNfeXRzIjpmYWxzZSwiaXNfY29udGFpbmVyIjpmYWxzZSwid29ya3NwYWNlIjoicHJvZHVjdGlvbiJ9.O86WxWITkQ0ivDDhm0EeNimr7vNuGeXiUgKdMjtHgMs', {"errors":{"path":"\/api\/v1\/store","collectWindowErrors":true,"preventDuplicateReports":true,"storageKeyPrefix":"EC_JET.ETC","samplingEnabled":true,"samplingRate":0.5},"vitals":{"path":"\/api\/v1\/vitals","samplingEnabled":true,"samplingRate":0.3},"resources":{"path":"\/api\/v1\/resources","samplingEnabled":true,"samplingRate":0.5,"durationThreshold":3000}});
+        }
+    };
+    m.parentNode.insertBefore(a, m);
+}(window, document, 'script', '//assets.poxo.com/jet/jet.js', 'EC_JET'));</script>
+<script type="text/javascript">window.CAFE24 = window.CAFE24 || {};CAFE24.ROUTE = {"is_mobile":false,"is_need_route":false,"language_code":"ZZ","path":{"origin":"\/brand\/philosophy.html","result":"\/brand\/philosophy.html","prefix":""},"shop_no":0,"skin_code":"default","support_language_list":{"ar":"ar_EG","ar-EG":"ar_EG","de":"de_DE","de-DE":"de_DE","en":"en_US","en-IN":"en_IN","en-PH":"en_PH","en-US":"en_US","es":"es_ES","es-ES":"es_ES","hi":"hi_IN","hi-IN":"hi_IN","id":"id_ID","id-ID":"id_ID","it":"it_IT","it-IT":"it_IT","ja":"ja_JP","ja-JP":"ja_JP","ko":"ko_KR","ko-KR":"ko_KR","ms":"ms_MY","ms-MY":"ms_MY","pt":"pt_PT","pt-PT":"pt_PT","ru":"ru_RU","ru-RU":"ru_RU","th":"th_TH","th-TH":"th_TH","tr":"tr_TR","tr-TR":"tr_TR","vi":"vi_VN","vi-VN":"vi_VN","zh":"zh_CN","zh-CN":"zh_CN","zh-HK":"zh_HK","zh-MO":"zh_MO","zh-SG":"zh_SG","zh-TW":"zh_TW"}};</script><script type="text/javascript">if (typeof EC_ROUTE === "undefined") {
+    /**
+     * 프론트용 라우트 플러그인
+     * @type {{bInit: boolean, init: EC_ROUTE.init}}
+     * CAFE24.ROUTE 참조
+     */
+    var EC_ROUTE = {
+        EC_DOMAIN_PATH_INFO: 'EC_DOMAIN_PATH_INFO',
+        bInit: false,
+        aFromList: [],
+        aToList: [],
+        aCleanFilter: null,
+        init: function () {
+            if (this.bInit || typeof CAFE24.ROUTE === 'undefined') {
+                return;
+            }
+            this.bInit = true;
+            this.aCleanFilter = [
+                /^shop[1-9][0-9]*$/,
+                /^(m|p)$/,
+                new RegExp('^(' + Object.keys(CAFE24.ROUTE.support_language_list).join('|')  + ')$'),
+                /^skin-(base|skin[1-9][0-9]*|mobile[0-9]*)$/,
+            ];
+        },
+        isNeedRoute: function ()
+        {
+            return CAFE24.ROUTE.is_need_route;
+        },
+        /**
+         *
+         * @param iShopNo
+         * @param bMobile
+         * @param sFrontLanguage
+         * @param sSkinCode
+         * @returns {*|string}
+         */
+        getUrlDomain: function (iShopNo, bMobile, sFrontLanguage, sSkinCode)
+        {
+            var oRouteConfig = {};
+            if (typeof iShopNo == 'undefined') {
+                oRouteConfig.shop_no = CAFE24.SDE_SHOP_NUM;
+            } else {
+                oRouteConfig.shop_no = iShopNo;
+            }
+            if (typeof bMobile == 'undefined') {
+                oRouteConfig.is_mobile = false;
+            } else {
+                oRouteConfig.is_mobile = bMobile;
+            }
+            if (typeof sFrontLanguage == 'undefined') {
+                oRouteConfig.language_code = '';
+            }else {
+                oRouteConfig.language_code = sFrontLanguage; // 내부에서 로직으로 동작할땐 언어_지역 형태의 로케일 형태를 따른다.
+            }
+            if (typeof sSkinCode == 'undefined') {
+                oRouteConfig.skin_code = '';
+            }else {
+                oRouteConfig.skin_code = sSkinCode;
+            }
+
+            var sDomain = '';
+            if (oRouteConfig.shop_no != CAFE24.SDE_SHOP_NUM) {
+                // 접근된 다른 멀티샵 도메인 정보는 primary domain 를 조회해야함으로 ajax 를 통해 정보를 얻는다.
+                sDomain = this._getUrlDomainMultishop(oRouteConfig);
+            } else {
+                // 샵이 동일할 경우에는 접근된 domain 에 path 정보만 정리하여 반환함.
+                sDomain = this._getUrlDomain(oRouteConfig);
+            }
+            return sDomain;
+        },
+        _getUrlDomainMultishop: function (oRouteConfig)
+        {
+            var sDomain = '';
+            EC$.ajax({
+                type: 'GET',
+                url: '/exec/front/Shop/Domain',
+                data: {
+                    '_shop_no' : oRouteConfig.shop_no,
+                    'is_mobile' : oRouteConfig.is_mobile,
+                    'language_code' : oRouteConfig.language_code,
+                    'skin_code' : oRouteConfig.skin_code,
+                },
+                async: false,
+                dataType: 'json',
+                cache: true,
+                success: function(oResult) {
+                    switch (oResult.code) {
+                        case '0000' :
+                            sDomain = oResult.data;
+                            break;
+                        default :
+                            break;
+                    }
+                    return false;
+                }
+            });
+            return sDomain;
+        },
+        _getUrlDomain: function (oRouteConfig)
+        {
+            oRouteConfig.domain = this._getCreateHost(oRouteConfig);
+            return location.protocol + '//' + oRouteConfig.domain + this._getCreateUri(oRouteConfig);
+        },
+        _getCreateHost : function (oRouteConfig)
+        {
+            var sHost = location.host;
+            var aHost = sHost.split('.');
+            if (this.isBaseDomain(sHost)) {
+                if (aHost.length > 3) {
+                    aHost[0] = '';
+                }
+            } else if (oRouteConfig.is_mobile) {
+                if (this.isMobileDomain()) {
+                    oRouteConfig.is_mobile = false;
+                }
+            }
+            return aHost.filter(Boolean).join('.');
+        },
+        _getCreateUri: function (oRouteInfo)
+        {
+            var aUrl = [];
+            if (this.isBaseDomain() && oRouteInfo.shop_no > 1) {
+                aUrl.push('shop' + oRouteInfo.shop_no);
+            }
+            if (oRouteInfo.is_mobile) {
+                aUrl.push('m');
+            }
+            if (oRouteInfo.language_code != 'ZZ' && oRouteInfo.language_code != '') {
+                var iIndex = Object.values(CAFE24.ROUTE.support_language_list).indexOf(oRouteInfo.language_code);
+                if (iIndex !== -1) {
+                    aUrl.push(Object.keys(CAFE24.ROUTE.support_language_list)[iIndex]);
+                }
+            }
+            if (this.isBaseDomain() && oRouteInfo.skin_code != 'default' && oRouteInfo.skin_code != '') {
+                aUrl.push('skin-' + oRouteInfo.skin_code);
+            }
+            var sUrl= '/';
+            if (aUrl.length > 0) {
+                sUrl= '/' + aUrl.join('/');
+                sUrl = this.rtrim(sUrl, '/');
+            }
+            return sUrl;
+        },
+        /**
+         * en, en-US => en_US
+         */
+        convertValidLanguageCode: function (sUrlLanguageCode)
+        {
+            if (typeof CAFE24.ROUTE.support_language_list[sUrlLanguageCode] != 'undefined') {
+                return CAFE24.ROUTE.support_language_list[sUrlLanguageCode];
+            }
+            return false;
+        },
+        isMobileDomain: function (sHost)
+        {
+            if (typeof sHost == 'undefined') {
+                sHost = location.host;
+            }
+            var aMatched = sHost.match(/^(m|mobile|skin\-mobile|skin\-mobile[0-9]+[\-]{2}shop[0-9]+|skin\-mobile[0-9]+|mobile[\-]{2}shop[0-9]+)\./i);
+            return aMatched != null;
+        },
+        isBaseDomain: function (sHost)
+        {
+            if (typeof sHost == 'undefined') {
+                sHost = location.host;
+            }
+            return sHost.indexOf(CAFE24.GLOBAL_INFO.getRootDomain()) !== -1;
+        },
+        removePrefixUrl: function (sUrl)
+        {
+            if (this.isNeedRoute()) {
+                sUrl = sUrl.replace(this.getPrefixUrl('/'), '/'); // 자동으로  prefix 붙은 영역을 제거해준다.
+            }
+            return sUrl;
+        },
+        getPrefixUrl: function (sUrl)
+        {
+            if (this.isNeedRoute() === false) {
+                return sUrl;
+            }
+            if (sUrl.indexOf('/') !== 0) {
+                return sUrl;
+            }
+            if (sUrl.match(/^\/{2,}/) !== null) {
+                return sUrl;
+            }
+
+            var iCachedPosition = this.aFromList.indexOf(sUrl);
+            if (iCachedPosition > -1) {
+                return this.aToList[iCachedPosition];
+            }
+
+            var bTailSlash = (sCleanUrl !== '/' && sUrl.substr(-1) === '/');
+            var sCleanUrl = this.getCleanUrl(sUrl);
+            var aPrefixPart = CAFE24.ROUTE.path.prefix.split('/');
+            var aUrlPart = sCleanUrl.split('/');
+            var bMatched = true;
+            var sReturnUrl = sCleanUrl;
+            if (aUrlPart.length < aPrefixPart.length) {
+                bMatched = false;
+            } else {
+                for (var i = 0; i < aPrefixPart.length ; i++) {
+                    if (aPrefixPart[i] != aUrlPart[i]) {
+                        bMatched = false;
+                        break;
+                    }
+                }
+            }
+            if (bMatched === false) {
+                if (sCleanUrl == '/') {
+                    sReturnUrl = CAFE24.ROUTE.path.prefix;
+                } else {
+                    sReturnUrl = CAFE24.ROUTE.path.prefix +  sCleanUrl;
+                }
+                sReturnUrl = bTailSlash ? sReturnUrl : this.rtrim(sReturnUrl, '/')
+                this.aFromList.push(sUrl);
+                this.aToList.push(sReturnUrl);
+            }
+            return sReturnUrl;
+        },
+        /**
+         * document.location.pathname 이 필요할 경우 사용한다.
+         * @returns {*}
+         */
+        getPathName: function()
+        {
+            if (typeof CAFE24.ROUTE.path.result == 'undefined') {
+                return document.location.pathname;
+            }
+            return CAFE24.ROUTE.path.result;
+        },
+        rtrim: function (str, chr)
+        {
+            var rgxtrim = (!chr) ? new RegExp('\\s+$') : new RegExp(chr+'+$');
+            return str.replace(rgxtrim, '');
+        },
+        getShopNo: function ()
+        {
+            return CAFE24.ROUTE.shop_no;
+        },
+        getSkinCode: function ()
+        {
+            return CAFE24.ROUTE.skin_code;
+        },
+        getLanguageCode: function ()
+        {
+            return CAFE24.ROUTE.language_code;
+        },
+        getMobile: function ()
+        {
+            return CAFE24.ROUTE.is_mobile;
+        },
+        getIsMobile: function ()
+        {
+            return CAFE24.ROUTE.is_mobile || CAFE24.ROUTE.skin_code.match(/^mobile[0-9]*$/);
+        },
+        getCleanUrl: function (sUrl)
+        {
+            if (sUrl === '/') {
+                return sUrl;
+            }
+
+            var aUrl = sUrl.split('/');
+            aUrl.shift();
+
+            if (aUrl.length < 1) {
+                return sUrl;
+            }
+
+            // 현재 4 depth 까지 미리보기 기능이 구현되어있음
+            var iPos = 0;
+            var bFind = false;
+            for (var i = 0; i < aUrl.length ; i++) {
+                bFind = false;
+                for (var iSub = iPos, iSubCount = this.aCleanFilter.length; iSub < iSubCount ; iSub++) {
+                    if (aUrl[i].match(this.aCleanFilter[iSub]) !== null) {
+                        bFind = true;
+                        iPos = iSub + 1;
+                        aUrl.splice(i, 1);
+                        i--; // aUrl 을 삭제해 주었으니 검색 조건을 -1 제거하여 초기화 한다. 다음 for i++ 로 증감 조회됨.
+                        break;
+                    }
+                }
+                if (bFind === false) {
+                    break;
+                }
+            }
+            return '/' + aUrl.join('/');
+        },
+        getIsEasyUrl : function ()
+        {
+            return !window.location.pathname.match(/^[\w\/\-\.]+(php|html|htm)$/i);
+        }
+    };
+    EC_ROUTE.init();
+}
+</script>
+<meta name="path_role" content="ETC">
+<meta name="keywords" content="Eastern Edition">
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=yes">
+    <!-- PG크로스브라우징필수내용 -->
+    <meta http-equiv="Cache-Control" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <meta http-equiv="Pragma" content="no-cache">
+    <!-- // PG크로스브라우징필수내용 -->
+
+        <!-- 해당 CSS는 쇼핑몰 전체 페이지에 영향을 줍니다. 삭제와 수정에 주의해주세요. -->
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+    <!-- 스마트디자인에서는 JQuery 1.4.4 버전이 내장되어있습니다. 추가로 호출하면 충돌이 생길 수 있습니다. -->
+    
+    
+    
+
+<meta name="naver-site-verification" content="5cb0ab3a09f3251b9e76cc66d956d7f57a6e1e3a">
+<meta name="google-site-verification" content="pPTKaO5MNm3tN672mt1m54jpIZxLa1-s-49I-MjxygI">
+<!-- Google Channel Site Verification -->
+<meta name="google-site-verification" content="5KRjb3Pr4aXQMKfllEQ63zDPDqrIyypYzd_QWaaziv4">
+<!-- Google Channel Site Verification -->
+
+<!-- Google Channel Site Verification -->
+<meta name="google-site-verification" content="AXid0z67VsDSPjx22T9bSikU3WE2siTHS1dFSL4FMTo">
+<!-- Google Channel Site Verification -->
+
+<link rel="canonical" href="https://en.eastern-edition.com/brand/philosophy.html">
+<link rel="alternate" href="https://m.en.eastern-edition.com/brand/philosophy.html">
+<meta property="og:url" content="https://en.eastern-edition.com/brand/philosophy.html">
+<meta property="og:site_name" content="Eastern Edition">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://en.eastern-edition.com/web/upload/share-image-2-021b16121860c787dfe8e9e73a9fab70.jpg">
+<link rel="shortcut icon" href="https://en.eastern-edition.com/web/upload/favicon-886fef59d4ab70b54b7f72c51e86917d.ico">
+<script type="text/javascript">var CAFE24API = { instance: [], MALL_ID: 'eichjay', SHOP_NO: 2, basicAuthKeys: {}, setBasicAuthKey: function (clientId, basicAuthKey) { if (typeof basicAuthKey !== 'string') { return; } if (clientId) { CAFE24API.basicAuthKeys[clientId] = basicAuthKey; } else { CAFE24API.basicAuthKeys['default'] = basicAuthKey; } }, init: function (appInfo) { if (typeof appInfo == 'object') { if (appInfo.hasOwnProperty('client_id')) { var appKey = appInfo.client_id; } } else { var appKey = appInfo; } if (appKey) { if (!this.instance[appKey]) { CAFE24API.clientId = appKey; if (appInfo.hasOwnProperty('version')) { CAFE24API.version = appInfo.version; } else { if (CAFE24API.hasOwnProperty('version')) { delete CAFE24API.version; } } var copyObject = CAFE24API.constructor(); for (var attr in CAFE24API) { if (CAFE24API.hasOwnProperty(attr)) { copyObject[attr] = CAFE24API[attr]; } } this.instance[appKey] = copyObject; } return this.instance[appKey]; } }, initializeXhr: function () { try { return new XMLHttpRequest(); } catch (error) { return new window.ActiveXObject('Microsoft.XMLHTTP'); } }, fullPath: function (url) { return 'https://eichjay.cafe24api.com' + url; }, getLoginProvider: function (callback) { if (!CAFE24API.__chkValidSessionScope(callback, 'customer')) { return; } callback(null, { 'login': CAPP_ASYNC_METHODS.AppCommon.getLoginProvider() }); }, getCustomerProvider: function (callback) { if (!CAFE24API.__chkValidSessionScope(callback, 'customer')) { return; } callback(null, { 'login': CAPP_ASYNC_METHODS.AppCommon.getCustomerProvider() }); }, getMemberID: function (callback) { if (!CAPP_ASYNC_METHODS.IS_LOGIN) { callback(null); } else { callback(CAPP_ASYNC_METHODS.AppCommon.getMemberID()); } }, getEncryptedMemberId: function (client_id, callback) { if (!CAFE24API.__chkValidSessionScope(callback, 'customer')) { return; } callback(null, CAPP_ASYNC_METHODS.AppCommon.getEncryptedMemberId(client_id)); }, getMemberInfo: function (callback) { callback({ 'id': CAPP_ASYNC_METHODS.AppCommon.getMemberInfo() }); }, getCustomerIDInfo: function (callback) { if (!CAFE24API.__scopeErr(callback, 'application')) { return; } callback(null, { 'id': CAPP_ASYNC_METHODS.AppCommon.getCustomerIDInfo() }); }, getCustomerInfo: function (callback) { if (!CAFE24API.__chkValidSessionScope(callback, 'customer')) { return; } callback(null, { 'customer': CAPP_ASYNC_METHODS.AppCommon.getCustomerInfo() }); }, getDefaultShippingAddress: function (callback) { if (!CAFE24API.__chkValidSessionScope(callback, 'customer')) { return; } callback(null, { 'shipping_address': CAPP_ASYNC_METHODS.AppCommon.getDefaultShippingAddress() }); }, getMileageInfo: function (callback) { if (!CAFE24API.__chkValidSessionScope(callback, 'customer')) { return; } callback(null, { 'mileage': CAPP_ASYNC_METHODS.AppCommon.getMileageInfo() }); }, getPointInfo: function (callback) { if (!CAFE24API.__chkValidSessionScope(callback, 'customer')) { return; } callback(null, { 'point': CAPP_ASYNC_METHODS.AppCommon.getPointInfo() }); }, getDepositInfo: function (callback) { if (!CAFE24API.__chkValidSessionScope(callback, 'customer')) { return; } callback(null, { 'deposit': CAPP_ASYNC_METHODS.AppCommon.getDepositInfo() }); }, getCreditInfo: function (callback) { if (!CAFE24API.__chkValidSessionScope(callback, 'customer')) { return; } callback(null, { 'credit': CAPP_ASYNC_METHODS.AppCommon.getCreditInfo() }); }, getCartList: function (callback) { if (!CAFE24API.__scopeErr(callback, 'personal')) { return; } CAPP_ASYNC_METHODS.AppCommon.getCartList().then(function (data) { callback(null, { 'carts': data }); }); }, getCartInfo: function (callback) { if (!CAFE24API.__chkValidSessionScope(callback, 'personal')) { return; } callback(null, { 'cart': CAPP_ASYNC_METHODS.AppCommon.getCartInfo() }); }, getCartItemList: function (callback) { if (!CAFE24API.__scopeErr(callback, 'order')) { return; } callback(null, { 'items': CAPP_ASYNC_METHODS.AppCommon.getCartItemList() }); }, getCartCount: function (callback) { if (!CAFE24API.__chkValidSessionScope(callback, 'personal')) { return; } callback(null, CAPP_ASYNC_METHODS.AppCommon.getCartCount()); }, getCouponCount: function (callback) { if (!CAFE24API.__chkValidSessionScope(callback, 'promotion')) { return; } callback(null, CAPP_ASYNC_METHODS.AppCommon.getCouponCount()); }, getWishCount: function (callback) { if (!CAFE24API.__chkValidSessionScope(callback, 'personal')) { return; } callback(null, CAPP_ASYNC_METHODS.AppCommon.getWishCount()); }, getShopInfo: function (callback) { if (!CAFE24API.__scopeErr(callback, 'store')) { return; } callback(null, { 'shop': CAPP_ASYNC_METHODS.AppCommon.getShopInfo() }); }, addCurrentProductToCart: function (mall_id, time, app_key, member_id, hmac, callback) { if (!CAFE24API.__scopeErr(callback, 'order')) { return; } CAPP_ASYNC_METHODS.AppCommon.addCurrentProductToCart(mall_id, time, app_key, member_id, hmac).then(function (data) { callback(null, { 'cart': data }); }).catch(function (data) { if (data) { callback(new Error('422'), { 'error': { code: data.code, message: data.message } }); } else { callback(new Error('422'), { 'error': { code: 422, message: 'This sdk is not available on the current page' } }); } }); }, precreateOrder: function (mall_id, time, app_key, member_id, hmac, callback) { if (!CAFE24API.__scopeErr(callback, 'order')) { return; } CAPP_ASYNC_METHODS.AppCommon.precreateOrder(mall_id, time, app_key, member_id, hmac).then(function (data) { callback(null, { 'order': data }); }).catch(function (data) { if (data) { callback(new Error('422'), { 'error': { code: data.code, message: data.message } }); } else { callback(new Error('422'), { 'error': { code: 422, message: 'This sdk is not available on the current page' } }); } }); }, calculatePayment: function (mall_id, request_time, app_key, member_id, request_data_json, hmac, callback) { if (!CAFE24API.__scopeErr(callback, 'order')) { return; } CAPP_ASYNC_METHODS.AppCommon.calculatePayment(mall_id, request_time, app_key, member_id, request_data_json, hmac).then(function (data) { callback(null, { 'expected_payment': data }); }).catch(function (data) { if (data) { callback(new Error('422'), { 'error': { code: data.code, message: data.message } }); } else { callback(new Error('422'), { 'error': { code: 422, message: 'This sdk is not available on the current page' } }); } }); }, precreateOrderV2: function (mall_id, time, app_key, member_id, request_data_json, hmac, callback) { if (!CAFE24API.__scopeErr(callback, 'order')) { return; } CAPP_ASYNC_METHODS.AppCommon.precreateOrderV2(mall_id, time, app_key, member_id, request_data_json, hmac).then(function (data) { callback(null, { 'order': data }); }).catch(function (data) { if (data) { callback(new Error('422'), { 'error': { code: data.code, message: data.message } }); } else { callback(new Error('422'), { 'error': { code: 422, message: 'This sdk is not available on the current page' } }); } }); }, getOrderItemList: function (start_date, end_date, order_status, page, count, order_id, callback) { if (!CAFE24API.__scopeErr(callback, 'order')) { return; } CAPP_ASYNC_METHODS.AppCommon.getOrderItemList(start_date, end_date, order_status, page, count, order_id).then(function (data) { callback(null, { 'items': data }); }).catch(function (data) { if (data) { callback(new Error('422'), { 'error': { code: data.code, message: data.message } }); } else { callback(new Error(422), { 'error': { code: 422, message: 'This sdk is not available on the current page' } }); } }); }, getOrderDetailInfo: function (shop_no, order_id, callback) { if (!CAFE24API.__scopeErr(callback, 'order')) { return; } CAPP_ASYNC_METHODS.AppCommon.getOrderDetailInfo(shop_no, order_id).then(function (data) { callback(null, { 'orders': data }); }).catch(function (data) { if (data) { callback(new Error('422'), { 'error': { code: data.code, message: data.message } }); } else { callback(new Error(422), { 'error': { code: 422, message: 'This sdk is not available on the current page' } }); } }); }, getClaimableItemList: function (order_id, customer_service_type, callback) { if (!CAFE24API.__scopeErr(callback, 'order')) { return; } CAPP_ASYNC_METHODS.AppCommon.getClaimableItemList(order_id, customer_service_type).then(function (data) { callback(null, { 'items': data }); }).catch(function (data) { if (data) { callback(new Error('422'), { 'error': { code: data.code, message: data.message } }); } else { callback(new Error(422), { 'error': { code: 422, message: 'This sdk is not available on the current page' } }); } }); }, emptyCart: function (basket_shipping_type, callback) { if (!CAFE24API.__scopeErr(callback, 'personal')) { return; } CAPP_ASYNC_METHODS.AppCommon.emptyCart(basket_shipping_type).then(function (data) { callback(null, { 'result': data }); }).catch(function (data) { if (data) { callback(new Error('422'), { 'error': { code: data.code, message: data.message } }); } else { callback(new Error(422), { 'error': { code: 422, message: 'This sdk is not available on the current page' } }); } }); }, deleteCartItems: function (basket_shipping_type, product_list, callback) { if (!CAFE24API.__scopeErr(callback, 'personal')) { return; } CAPP_ASYNC_METHODS.AppCommon.deleteCartItems(basket_shipping_type, product_list).then(function (data) { callback(null, { 'result': data }); }).catch(function (data) { if (data) { callback(new Error('422'), { 'error': { code: data.code, message: data.message } }); } else { callback(new Error(422), { 'error': { code: 422, message: 'This sdk is not available on the current page' } }); } }); }, addCart: function (basket_type, prepaid_shipping_fee, product_list, callback) { if (!CAFE24API.__scopeErr(callback, 'personal')) { return; } CAPP_ASYNC_METHODS.AppCommon.addCart(basket_type, prepaid_shipping_fee, product_list).then(function (data) { callback(null, data); }).catch(function (data) { if (data) { callback(new Error('422'), { 'error': { code: data.code, message: data.message } }); } else { callback(new Error(422), { 'error': { code: 422, message: 'This sdk is not available on the current page' } }); } }) }, addBundleProductsCart: function (basket_type, prepaid_shipping_fee, product_list, callback) { if (!CAFE24API.__scopeErr(callback, 'personal')) { return; } CAPP_ASYNC_METHODS.AppCommon.addBundleProductsCart(basket_type, prepaid_shipping_fee, product_list).then(function (data) { callback(null, data); }).catch(function (data) { if (data) { callback(new Error('422'), { 'error': { code: data.code, message: data.message } }); } else { callback(new Error(422), { 'error': { code: 422, message: 'This sdk is not available on the current page' } }); } }) }, get: function (url, callback) { return CAFE24API.complete('GET', url, this, null, callback); }, post: function (url, params, callback) { return CAFE24API.complete('POST', url, this, params, callback); }, put: function (url, params, callback) { return CAFE24API.complete('PUT', url, this, params, callback); }, delete: function (url, callback) { return CAFE24API.complete('DELETE', url, this, null, callback); }, complete: function (method, url, obj, params, callback) { var xhr = CAFE24API.sendXhr(method, url, obj, params, callback); xhr.onreadystatechange = function () { if (xhr.readyState === XMLHttpRequest.DONE) { if (xhr.status >= 200 && xhr.status <= 208) { callback(null, JSON.parse(xhr.responseText)); } else { callback(new Error(xhr.status), JSON.parse(xhr.responseText)); } } }; }, sendXhr: function (method, url, obj, params, callback) { if (method !== 'POST') { var url = obj.fullPath(url); } var xhr = obj.initializeXhr(); var queryVars = {}; if (obj.clientId) queryVars['cafe24_app_key'] = obj.clientId; if (obj.version) queryVars['cafe24_api_version'] = obj.version; var basicAuthKey = CAFE24API.basicAuthKeys[obj.clientId] || CAFE24API.basicAuthKeys['default']; if (basicAuthKey && basicAuthKey.length > 0) { queryVars['authorization'] = 'Basic ' + basicAuthKey; } if (params === null) { var seperator = url.indexOf('?') == -1 ? '?' : '&'; var queryString = []; for (var key in queryVars) { queryString.push(key + '=' + encodeURIComponent(queryVars[key])); } if (queryString.length > 0) { url = url + seperator + queryString.join('&'); } } xhr.open(method, url, true); if (typeof params == 'object' && params !== null) { xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded; charset=utf-8'); for (var key in queryVars) { params[key] = queryVars[key]; } params = 'formData=' + JSON.stringify(params); } xhr.send(params || null); return xhr; }, __sessionErr: function (callback) { callback(new Error(403), { 'error': { code: 403, message: 'Failed to get session. Only available when log in.' } }); }, __scopeErr: function (callback, scope) { if (typeof CAFE24.APPSCRIPT_SDK_DATA != "undefined" && jQuery.inArray(scope, CAFE24.APPSCRIPT_SDK_DATA) > -1) { return true; } callback(new Error(403), { 'error': { code: 403, message: 'You do not have the necessary authority(scope) to use the SDK.' } }); }, __chkValidSessionScope: function (callback, scope) { if (!CAPP_ASYNC_METHODS.IS_LOGIN) { CAFE24API.__sessionErr(callback); return false; } if (!CAFE24API.__scopeErr(callback, scope)) { return false; } return true; } }; </script>
+<script type="text/javascript">
+window.CAFE24 = window.CAFE24 || {};
+CAFE24.MANIFEST_CACHE_REVISION = '2608051495';
+CAFE24.getDeprecatedNamespace = function(sDeprecatedNamespace, sSupersededNamespace) {
+var sNamespace = sSupersededNamespace 
+? sSupersededNamespace 
+: sDeprecatedNamespace.replace(/^EC_/, '');
+return CAFE24[sNamespace];
+}
+CAFE24.FRONT_LANGUAGE_CODE = "en_US";
+CAFE24.MOBILE = false;
+CAFE24.MOBILE_DEVICE = false;
+CAFE24.MOBILE_USE = true;
+var EC_MOBILE = CAFE24.MOBILE;
+var EC_MOBILE_DEVICE = CAFE24.MOBILE_DEVICE;
+var EC_MOBILE_USE = CAFE24.MOBILE_USE;
+CAFE24.SKIN_CODE = "skin18";
+CAFE24.FRONT_EXTERNAL_SCRIPT_VARIABLE_DATA = {"common_member_id_crypt":""};
+var EC_FRONT_EXTERNAL_SCRIPT_VARIABLE_DATA = CAFE24.getDeprecatedNamespace('EC_FRONT_EXTERNAL_SCRIPT_VARIABLE_DATA');
+CAFE24.SDE_SHOP_NUM = 2;CAFE24.SHOP = {getLanguage : function() { return "en_US"; },getSkinLanguageCode : function() { return "ko_KR"; },getCurrency : function() { return "USD"; },getFlagCode : function() { return "US"; },getTimezone: function() { return "Asia/Seoul" },getDateFormat: function() { return "Y-m-d" },isMultiShop : function() { return true; },isDefaultShop : function() { return false; },isDefaultLanguageShop : function(sLanguageCode) { return SHOP.isDefaultShop() && SHOP.isLanguageShop(sLanguageCode); },isKR : function() { return false; },isUS : function() { return true; },isJP : function() { return false; },isCN : function() { return false; },isTW : function() { return false; },isES : function() { return false; },isPT : function() { return false; },isVN : function() { return false; },isPH : function() { return false; },getCountryAndLangMap : function() { return {
+"KR": "ko_KR",
+"US": "en_US",
+"JP": "ja_JP",
+"CN": "zh_CN",
+"TW": "zh_TW",
+"VN": "vi_VN",
+"PH": "en_PH"
+}},isLanguageShop : function(sLanguageCode) { return sLanguageCode === "en_US"; },getDefaultShopNo : function() { return 1; },getProductVer : function() { return 2; },isSDE : function() { return true; },isMode : function() {return false; },getModeName : function() {return false; },isMobileAdmin : function() {return false; },isNewProMode : function() {return true; },isExperienceMall : function() { return false; },isDcollection : function() {return false; },isYoutubeShops : function() {return false; },getYtShopsShopNo : function() {return 0; },isFrontDesignChangeRequired : function() {return false;},isG2G : function() {return false; },getAdminID : function() {return ''},getMallID : function() {return 'eichjay'},getCurrencyFormat : function(sPriceTxt, bIsNumberFormat) { 
+sPriceTxt = String(sPriceTxt);
+var aCurrencySymbol = ["$","",false];
+if (typeof CAFE24.SHOP_PRICE !== 'undefined' && isNaN(sPriceTxt.replace(/[,]/gi, '')) === false && bIsNumberFormat === true) {
+// bIsNumberFormat 사용하려면 Ui(':libUipackCurrency')->plugin('Currency') 화폐 라이브러리 추가 필요
+sPriceTxt = CAFE24.SHOP_PRICE.toShopPrice(sPriceTxt.replace(/[,]/gi, ''), true, CAFE24.SDE_SHOP_NUM);
+}
+try {
+var sPlusMinusSign = (sPriceTxt.toString()).substr(0, 1);
+if (sPlusMinusSign === '-' || sPlusMinusSign === '+') {
+sPriceTxt = (sPriceTxt.toString()).substr(1);
+return sPlusMinusSign + aCurrencySymbol[0] + sPriceTxt + aCurrencySymbol[1];
+} else {
+return aCurrencySymbol[0] + sPriceTxt + aCurrencySymbol[1];
+}
+} catch (e) {
+return aCurrencySymbol[0] + sPriceTxt + aCurrencySymbol[1];
+}
+}};CAFE24.CURRENCY_INFO = {getOriginReferenceCurrency : function() {return 'INR'},getCurrencyList : function(sCurrencyCode) { var aCurrencyList = {"KRW":{"currency_symbol":"\uffe6","decimal_place":0,"round_method_type":"F"},"JPY":{"currency_symbol":"&yen;","decimal_place":0,"round_method_type":"F"},"VND":{"currency_symbol":"&#8363;","decimal_place":0,"round_method_type":"F"},"PHP":{"currency_symbol":"&#8369;","decimal_place":2,"round_method_type":"R"},"CNY":{"currency_symbol":"&yen;","decimal_place":2,"round_method_type":"R"},"TWD":{"currency_symbol":"NT$","decimal_place":0,"round_method_type":"F"},"EUR":{"currency_symbol":"\u20ac","decimal_place":2,"round_method_type":"R"},"BRL":{"currency_symbol":"R$","decimal_place":2,"round_method_type":"R"},"AUD":{"currency_symbol":"A$","decimal_place":2,"round_method_type":"R"},"BHD":{"currency_symbol":".&#1583;.&#1576;","decimal_place":3,"round_method_type":"R"},"BDT":{"currency_symbol":"&#2547;","decimal_place":2,"round_method_type":"R"},"GBP":{"currency_symbol":"&pound;","decimal_place":2,"round_method_type":"R"},"CAD":{"currency_symbol":"C$","decimal_place":2,"round_method_type":"R"},"CZK":{"currency_symbol":"K&#269;","decimal_place":2,"round_method_type":"R"},"DKK":{"currency_symbol":"kr","decimal_place":2,"round_method_type":"R"},"HKD":{"currency_symbol":"HK$","decimal_place":2,"round_method_type":"R"},"HUF":{"currency_symbol":"Ft","decimal_place":2,"round_method_type":"R"},"INR":{"currency_symbol":"&#8377;","decimal_place":2,"round_method_type":"R"},"IDR":{"currency_symbol":"Rp","decimal_place":0,"round_method_type":"F"},"ILS":{"currency_symbol":"&#8362;","decimal_place":2,"round_method_type":"R"},"JOD":{"currency_symbol":" &#1583;&#1610;&#1606;&#1575;&#1585;","decimal_place":3,"round_method_type":"R"},"KWD":{"currency_symbol":"&#1583;&#1610;&#1606;&#1575;&#1585;","decimal_place":3,"round_method_type":"R"},"MYR":{"currency_symbol":"RM","decimal_place":2,"round_method_type":"R"},"MXN":{"currency_symbol":"Mex$","decimal_place":2,"round_method_type":"R"},"NZD":{"currency_symbol":"NZ$","decimal_place":2,"round_method_type":"R"},"NOK":{"currency_symbol":"kr","decimal_place":2,"round_method_type":"R"},"PKR":{"currency_symbol":"&#8360;","decimal_place":2,"round_method_type":"R"},"PLN":{"currency_symbol":"z\u0142","decimal_place":2,"round_method_type":"R"},"RUB":{"currency_symbol":"\u0440\u0443\u0431","decimal_place":2,"round_method_type":"R"},"SAR":{"currency_symbol":"&#65020;","decimal_place":2,"round_method_type":"R"},"SGD":{"currency_symbol":"S$","decimal_place":2,"round_method_type":"R"},"ZAR":{"currency_symbol":"R","decimal_place":2,"round_method_type":"R"},"SEK":{"currency_symbol":"kr","decimal_place":2,"round_method_type":"R"},"CHF":{"currency_symbol":"Fr","decimal_place":2,"round_method_type":"R"},"THB":{"currency_symbol":"&#3647;","decimal_place":2,"round_method_type":"R"},"TRY":{"currency_symbol":"TL","decimal_place":2,"round_method_type":"R"},"AED":{"currency_symbol":"&#1601;&#1604;&#1587;","decimal_place":2,"round_method_type":"R"}}; return aCurrencyList[sCurrencyCode] },isUseReferenceCurrency : function() {return false }};CAFE24.COMMON_UTIL = {convertSslForString : function(sString) { return sString.replace(/http:/gi, '');},convertSslForHtml : function(sHtml) { return sHtml.replace(/((?:src|href)\s*=\s*['"])http:(\/\/(?:[a-z0-9\-_\.]+)\/)/ig, '$1$2');},getProtocol : function() { return 'https'; },moveSsl : function() { if (CAFE24.COMMON_UTIL.getProtocol() === 'http') { var oLocation = jQuery(window.location); var sUrl = 'https://' + oLocation.attr('host') + oLocation.attr('pathname') + oLocation.attr('search'); window.location.replace(sUrl); } },setEcCookie : function(sKey, sValue, iExpire) {var exdate = new Date();exdate.setDate(exdate.getDate() + iExpire);var setValue = escape(sValue) + "; domain=." + CAFE24.GLOBAL_INFO.getBaseDomain() + "; path=/;expires=" + exdate.toUTCString();document.cookie = sKey + "=" + setValue;}};CAFE24.SHOP_LIB_INFO = {getBankInfo : function() { 
+var oBankInfo = "";
+$.ajax({
+type: "GET",
+url: "/exec/front/Shop/Bankinfo",
+dataType: "json",
+async: false,
+success: function(oResponse) {
+oBankInfo = oResponse;
+}
+});
+return oBankInfo; }};            var EC_SDE_SHOP_NUM = CAFE24.SDE_SHOP_NUM;
+var SHOP = CAFE24.getDeprecatedNamespace('SHOP');
+var EC_COMMON_UTIL = CAFE24.getDeprecatedNamespace('EC_COMMON_UTIL');
+var EC_SHOP_LIB_INFO = CAFE24.getDeprecatedNamespace('EC_SHOP_LIB_INFO');
+var EC_CURRENCY_INFO = CAFE24.getDeprecatedNamespace('EC_CURRENCY_INFO');
+CAFE24.ROOT_DOMAIN = "cafe24.com";
+CAFE24.API_DOMAIN = "cafe24api.com";
+CAFE24.GLOBAL_INFO = (function() {
+var oData = {"base_domain":"eichjay.cafe24.com","root_domain":"cafe24.com","api_domain":"cafe24api.com","is_global":false,"is_global_standard":false,"country_code":"KR","language_code":"ko_KR","admin_language_code":"ko_KR","front_language_code":"ko_KR"};
+return {
+getBaseDomain: function() {
+return oData['base_domain'];
+},
+getRootDomain: function() {
+return oData['root_domain'];
+},
+getApiDomain: function() {
+return oData['api_domain'];
+},
+isGlobal: function() {
+return oData['is_global'];
+},
+isGlobalStandard: function() {
+return oData['is_global_standard'];
+},
+getCountryCode: function() {
+return oData['country_code'];
+},
+getLanguageCode: function() {
+return oData['language_code'];
+},
+getAdminLanguageCode: function() {
+return oData['admin_language_code'];
+},
+getFrontLanguageCode: function() {
+return oData['front_language_code'];
+}
+};
+})();
+var EC_ROOT_DOMAIN = CAFE24.ROOT_DOMAIN;
+var EC_API_DOMAIN = CAFE24.API_DOMAIN;
+var EC_TRANSLATE_LOG_STATUS = CAFE24.TRANSLATE_LOG_STATUS;
+var EC_GLOBAL_INFO = CAFE24.getDeprecatedNamespace('EC_GLOBAL_INFO');
+CAFE24.AVAILABLE_LANGUAGE = ["ko_KR","zh_CN","en_US","zh_TW","es_ES","pt_PT","vi_VN","ja_JP","en_PH"];
+CAFE24.AVAILABLE_LANGUAGE_CODES = {"ko_KR":"KOR","zh_CN":"CHN","en_US":"ENG","zh_TW":"TWN","es_ES":"ESP","pt_PT":"PRT","vi_VN":"VNM","ja_JP":"JPN","en_PH":"PHL"};
+var EC_AVAILABLE_LANGUAGE = CAFE24.AVAILABLE_LANGUAGE;
+var EC_AVAILABLE_LANGUAGE_CODES = CAFE24.AVAILABLE_LANGUAGE_CODES;
+CAFE24.GLOBAL_PRODUCT_LANGUAGE_CODES = {  
+sClearanceCategoryCode: '',
+sManualLink: '//support.cafe24.com/hc/ko/articles/7739013909529',
+sHsCodePopupLink: 'https://www.wcotradetools.org/en/harmonized-system',
+aCustomRegex: '"PHL" : "^[0-9]{8}[A-Z]?$"',
+sCountryCodeData: 'kor',
+sEnglishExampleURlForGlobal: '',
+aReverseAddressCountryCode: ["VNM","PHL"],
+aSizeGuideCountryAlign: '["US","UK","EU","KR","JP","CN"]',
+aIsSupportTran: ["ja_JP","zh_CN","zh_TW","en_US","vi_VN","en_PH","pt_PT","es_ES"]
+};
+var EC_GLOBAL_PRODUCT_LANGUAGE_CODES = CAFE24.getDeprecatedNamespace('EC_GLOBAL_PRODUCT_LANGUAGE_CODES');
+CAFE24.GLOBAL_ORDER_LANGUAGE_CODES = {
+aModifyOrderLanguage: {"KR":"ko_KR","JP":"ja_JP","CN":"zh_CN","TW":"zh_TW","VN":"vi_VN","PH":"en_PH"},
+aUseIdCardKeyCountry: ["CN","TW"],
+aLanguageWithCountryCode: {"zh_CN":["CN","CHN","HK","HNK"],"ja_JP":["JP","JPN"],"zh_TW":["TW","TWN"],"ko_KR":["KR","KOR"],"vi_VN":["VN","VNM"],"en_PH":["PH","PHL"]},
+aCheckDisplayRequiredIcon: ["ja_JP","zh_CN","zh_TW","en_US","vi_VN","en_PH"],
+aSetReceiverName: {"zh_CN":{"sCountry":"CN","bUseLastName":true},"zh_TW":{"sCountry":"TW","bUseLastName":false},"ja_JP":{"sCountry":"JP","bUseLastName":true}},
+aSetDeferPaymethodLanguage: {"ja_JP":"\uc77c\ubcf8","zh_CN":"\uc911\uad6d"},
+aUseDeferPaymethod: ["ja_JP","zh_CN"],
+aCheckShippingCompanyAndPaymethod: ["ja_JP","zh_CN"],
+aSetDeferPaymethodLanguageForShipping: {"ja_JP":"\u65e5\u672c","zh_CN":"\uc911\uad6d"},
+aCheckStoreByPaymethod: ["ja_JP","zh_CN"],
+aCheckIsEmailRequiredForJs: ["en_US","zh_CN","zh_TW","ja_JP","vi_VN","en_PH"],
+aSetIdCardKeyCountryLanguage: {"CN":"\uc911\uad6d\uc758","TW":"\ub300\ub9cc\uc758"},
+aReverseGlobalAddress: ["en_PH","vi_VN","PHL","VNM","VN","PH"],
+aNoCheckZipCode: ["KOR","JPN"],
+aNotPostCodeAPICountryList: ["en_US","es_ES","pt_PT","en_PH"],
+aEnableSearchExchangeAddr: ["KR","JP","CN","VN","TW","PH"],
+aDuplicatedBaseAddr: ["TW","JP"],
+aReverseAddressCountryCode: ["VN","PH"],
+aCheckZipCode: ["PHL","en_PH","PH"]
+};
+var EC_GLOBAL_ORDER_LANGUAGE_CODES = CAFE24.getDeprecatedNamespace('EC_GLOBAL_ORDER_LANGUAGE_CODES');
+CAFE24.GLOBAL_MEMBER_LANGUAGE_CODES = {  
+sAdminWebEditorLanguageCode: 'ko' ,
+oNotAvailDecimalPointLanguages: ["ko_KR","ja_JP","zh_TW","vi_VN"],
+oAddressCountryCode: {"KOR":"ko_KR","JPN":"ja_JP","CHN":"zh_CN","TWN":"zh_TW","VNM":"vi_VN","PHL":"en_PH"},
+};
+var EC_GLOBAL_MEMBER_LANGUAGE_CODES = CAFE24.getDeprecatedNamespace('EC_GLOBAL_MEMBER_LANGUAGE_CODES');
+CAFE24.GLOBAL_BOARD_LANGUAGE_CODES = {  
+bUseLegacyBoard: true
+};
+var EC_GLOBAL_BOARD_LANGUAGE_CODES = CAFE24.getDeprecatedNamespace('EC_GLOBAL_BOARD_LANGUAGE_CODES');
+CAFE24.GLOBAL_MALL_LANGUAGE_CODES = {
+oDesign: {
+oDesignAddReplaceInfo: {"group_id":"SKIN.ADD.ADMIN.DESIGNDETAIL","replacement":{"KR":"KOREAN","US":"ENGLISH","JP":"JAPANESE","CN":"SIMPLIFIED.CHINESE","TW":"TRADITIONAL.CHINESE","ES":"SPANISH","PT":"PORTUGUESE","PH":"ENGLISH"}},
+oDesignDetailLanguageCountryMap: {"KR":"ko_KR","JP":"ja_JP","CN":"zh_CN","TW":"zh_TW","US":"en_US","ES":"es_ES","PT":"pt_PT","PH":"en_PH"},
+oSmartDesignSwitchTipLink: {"edibot":{"img":"\/\/img.echosting.cafe24.com\/smartAdmin\/img\/design\/img_editor_dnd.png","link":"\/\/ecsupport.cafe24.com\/board\/free\/list.html?board_act=list&board_no=12&category_no=9&cate_no=9"},"smart":{"img":"\/\/img.echosting.cafe24.com\/smartAdmin\/img\/design\/ko_KR\/img_editor_smart.png","link":"\/\/sdsupport.cafe24.com"}},
+oSmartDesignDecoShopList: ["ko_KR","ja_JP","zh_CN","en_US","zh_TW","es_ES","pt_PT"],
+oSmartDesignDecoMultilingual: {"list":{"ko_KR":"KOREAN","en_US":"ENGLISH","ja_JP":"JAPANESE","zh_CN":"SIMPLIFIED.CHINESE","zh_TW":"TRADITIONAL.CHINESE","es_ES":"SPANISH","pt_PT":"PORTUGUESE","vi_VN":"VIETNAMESE"},"group_id":"EDITOR.LAYER.EDITING.DECO"},
+aSmartDesignModuleShopList: ["ko_KR","ja_JP","zh_CN","en_US","zh_TW","es_ES","pt_PT"]
+},
+oStore: {
+oMultiShopCurrencyInfo: {"en_US":{"currency":"USD"},"zh_CN":{"currency":"USD","sub_currency":"CNY"},"ja_JP":{"currency":"JPY"},"zh_TW":{"currency":"TWD"},"es_ES":{"currency":"EUR"},"pt_PT":{"currency":"EUR"},"ko_KR":{"currency":"KRW"},"vi_VN":{"currency":"VND"},"en_PH":{"currency":"PHP"}},
+oBrowserRedirectLanguage: {"ko":{"primary":"ko_KR","secondary":"en_US"},"en":{"detail":{"en-ph":{"primary":"en_PH","secondary":"en_US"},"en-us":{"primary":"en_US","secondary":"es_ES"},"default":{"primary":"en_US","secondary":"es_ES"}}},"ja":{"primary":"ja_JP","secondary":"en_US"},"zh":{"detail":{"zh-cn":{"primary":"zh_CN","secondary":"en_US"},"zh-tw":{"primary":"zh_TW","secondary":"zh_CN"},"default":{"primary":"en_US","secondary":"ko_KR"}}},"es":{"primary":"es_ES","secondary":"en_US"},"pt":{"primary":"pt_PT","secondary":"en_US"},"vi":{"primary":"vi_VN","secondary":"en_US"},"default":{"primary":"en_US","secondary":"ko_KR"}},
+aChangeableLanguages: ["en_US","ja_JP","ko_KR"],
+aNoZipCodeLanguage: ["ko_KR","ja_JP"]
+},
+oMobile: {
+sSmartWebAppFaqUrl: "https://support.cafe24.com/hc/ko/articles/8466586607641",
+sAmpFaqUrl: "https://ecsupport.cafe24.com/board/free/read.html?no=1864&board_no=5&category_no=13&cate_no=13&category_no=13&category_no=13",
+},
+oPromotion: {
+bQrCodeAvailable: true,
+bSnsMarketingAvailable: true
+},
+oShippingReverseAddressLanguage: ["vi_VN","en_PH"] ,
+oGlobalStandardSwitchHelpCodeLink: {"SH.DS":{"link":"\/\/serviceguide.cafe24shop.com\/en_PH\/SH.DS.html"},"PR.DS":{"link":"\/\/serviceguide.cafe24shop.com\/en_PH\/PR.DS.html"},"OR.SM.BO":{"link":"\/\/serviceguide.cafe24shop.com\/en_PH\/OR.SM.BO.html"},"DE.DS":{"link":"\/\/serviceguide.cafe24shop.com\/en_PH\/DE.DS.html"},"MB.DS":{"link":"\/\/serviceguide.cafe24shop.com\/en_PH\/MB.DS.html"},"PM.DS":{"link":"\/\/serviceguide.cafe24shop.com\/en_PH\/PM.DS.html"}},
+getAdminMainLocaleLanguage: function(sSkinLocaleCode) {
+var oLocaleData = [];
+var locale = "";
+var shopLangName = "";
+if (sSkinLocaleCode == "US") {
+locale = "en_US";
+shopLangName = "ENGLISH";
+} else if (sSkinLocaleCode == "JP") {
+locale = "ja_JP";
+shopLangName = "JAPANESE";
+} else if (sSkinLocaleCode == "CN") {
+locale = "zh_CN";
+shopLangName = "SIMPLIFIED.CHINESE";
+} else if (sSkinLocaleCode == "TW") {
+locale = "zh_TW";
+shopLangName = "TRADITIONAL.CHINESE";
+} else if (sSkinLocaleCode == "ES") {
+locale = "es_ES";
+shopLangName = "SPANISH";
+} else if (sSkinLocaleCode == "PT") {
+locale = "pt_PT";
+shopLangName = "PORTUGUESE";
+} else if (sSkinLocaleCode == "VN") {
+locale = "vi_VN";
+shopLangName = "VIETNAMESE";
+} else if(sSkinLocaleCode == "PH") {
+locale = "en_PH";
+shopLangName = "ENGLISH.PH";
+}
+oLocaleData["locale"] = locale;
+oLocaleData["shopLangName"] = shopLangName;
+return oLocaleData;
+}
+};
+var EC_GLOBAL_MALL_LANGUAGE_CODES = CAFE24.getDeprecatedNamespace('EC_GLOBAL_MALL_LANGUAGE_CODES');
+CAFE24.GLOBAL_DATETIME_INFO = {
+oConstants: {"STANDARD_DATE_REGEX":"\/([12]\\d{3}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01]))\/","IN_ZONE":"inZone","OUT_ZONE":"outZone","IN_FORMAT":"inFormat","OUT_FORMAT":"outFormat","IN_DATE_FORMAT":"inDateFormat","IN_TIME_FORMAT":"inTimeFormat","OUT_DATE_FORMAT":"outDateFormat","OUT_TIME_FORMAT":"outTimeFormat","IN_FORMAT_DATE_ONLY":1,"IN_FORMAT_TIME_ONLY":2,"IN_FORMAT_ALL":3,"OUT_FORMAT_DATE_ONLY":1,"OUT_FORMAT_TIME_ONLY":2,"OUT_FORMAT_ALL":3,"DATE_ONLY":"YYYY-MM-DD","TIME_ONLY":"HH:mm:ss","FULL_TIME":"YYYY-MM-DD HH:mm:ss","ISO_8601":"YYYY-MM-DD[T]HH:mm:ssZ","YEAR_ONLY":"YYYY","MONTH_ONLY":"MM","DAY_ONLY":"DD","WEEK_ONLY":"e","TIME_H_I_ONLY":"HH:mm","TIME_HOUR_ONLY":"HH","TIME_MINUTE_ONLY":"mm","POSTGRE_FULL_TIME":"YYYY-MM-DD HH24:MI:SS","POSTGRE_TIME_ONLY":" HH24:MI:SS","MICRO_SECOND_ONLY":"u","SEOUL":"Asia\/Seoul","TOKYO":"Asia\/Tokyo","SHANGHAI":"Asia\/Shanghai","TAIPEI":"Asia\/Taipei","HANOI":"Asia\/Bangkok","LOS_ANGELES":"America\/Los_Angeles","LISBON":"Europe\/Lisbon","MADRID":"Europe\/Madrid","SINGAPORE":"Asia\/Singapore","UTC":"Etc\/UTC","MAX_DATETIME":"9999-12-31 23:59:59"},
+oOptions: {"inZone":"Asia\/Seoul","inFormat":"YYYY-MM-DD HH:mm:ss","inDateFormat":"YYYY-MM-DD","inTimeFormat":"HH:mm:ss","outZone":"Asia\/Seoul","outFormat":"YYYY-MM-DD HH:mm:ss","outDateFormat":"YYYY-MM-DD","outTimeFormat":"HH:mm:ss"},
+oPolicies: [],
+sOverrideTimezone: '',
+sMomentNamespace: 'EC_GLOBAL_MOMENT'
+};
+CAFE24.FRONT_JS_CONFIG_MANAGE = {"sSmartBannerScriptUrl":"https:\/\/app4you.cafe24.com\/SmartBanner\/tunnel\/scriptTags?vs=1563164396689206","sMallId":"eichjay","sDefaultAppDomain":"https:\/\/app4you.cafe24.com","sWebLogOffFlag":"F","cdnUrl":"https:\/\/cafe24img.poxo.com\/eichjay"};
+var EC_FRONT_JS_CONFIG_MANAGE = CAFE24.getDeprecatedNamespace('EC_FRONT_JS_CONFIG_MANAGE');
+CAFE24.FRONT_JS_CONFIG_MEMBER = {"sAuthUrl":"https:\/\/ipin-ec.cafe24.com\/certify\/v1\/?action=auth"};
+var EC_FRONT_JS_CONFIG_MEMBER = CAFE24.getDeprecatedNamespace('EC_FRONT_JS_CONFIG_MEMBER');
+CAFE24.FRONT_JS_CONFIG_SHOP = {"search_period":[],"calendar_config":{"maxDate":"2028-08-05","locale":"en"}};
+var EC_FRONT_JS_CONFIG_SHOP = CAFE24.getDeprecatedNamespace('EC_FRONT_JS_CONFIG_SHOP');
+typeof window.CAFE24 === "undefined" && (window.CAFE24 = {});
+CAFE24.FRONTEND = {"FW_MANIFEST_CACHE_REVISION":2608051495,"IS_WEB_VIEW":"F"};
+CAFE24.ROUTE = {"is_mobile":false,"is_need_route":false,"language_code":"ZZ","path":{"origin":"\/brand\/philosophy.html","result":"\/brand\/philosophy.html","prefix":""},"shop_no":0,"skin_code":"default","support_language_list":{"ar":"ar_EG","ar-EG":"ar_EG","de":"de_DE","de-DE":"de_DE","en":"en_US","en-IN":"en_IN","en-PH":"en_PH","en-US":"en_US","es":"es_ES","es-ES":"es_ES","hi":"hi_IN","hi-IN":"hi_IN","id":"id_ID","id-ID":"id_ID","it":"it_IT","it-IT":"it_IT","ja":"ja_JP","ja-JP":"ja_JP","ko":"ko_KR","ko-KR":"ko_KR","ms":"ms_MY","ms-MY":"ms_MY","pt":"pt_PT","pt-PT":"pt_PT","ru":"ru_RU","ru-RU":"ru_RU","th":"th_TH","th-TH":"th_TH","tr":"tr_TR","tr-TR":"tr_TR","vi":"vi_VN","vi-VN":"vi_VN","zh":"zh_CN","zh-CN":"zh_CN","zh-HK":"zh_HK","zh-MO":"zh_MO","zh-SG":"zh_SG","zh-TW":"zh_TW"}};
+</script>
+
+<link rel="stylesheet" type="text/css" href="./EASTERN EDITION_files/optimizer.php"><link rel="stylesheet" type="text/css" href="./EASTERN EDITION_files/optimizer_user.php">
+
+<title>EASTERN EDITION</title></head>
+<body id="main" class="scroll">    <div id="wrap">
+        <script src="./EASTERN EDITION_files/jquery-3.5.1.min.js.download"></script>
+<link href="./EASTERN EDITION_files/css2" rel="stylesheet">
+<link href="./EASTERN EDITION_files/SUIT.css" rel="stylesheet">
+<script src="./EASTERN EDITION_files/epblossom.js.download"></script>
+
+
+
+<div id="header-pc" class="pc_header scroll">
+    <div class="header-top">
+        <ul class="center">
+            <a href="https://en.eastern-edition.com/" class="en enn"><img src="./EASTERN EDITION_files/logo-t.svg"></a>
+        </ul>
+        <ul class="left">
+            <li data-id="product" class="hover"><a href="https://en.eastern-edition.com/brand/philosophy.html#none" class="en">PRODUCTS</a></li>
+            <li><a href="https://en.eastern-edition.com/project/list.html?cate_no=119" class="en">PROJECT</a></li>
+            <li data-id="about" class="hover active"><a href="https://en.eastern-edition.com/brand/philosophy.html#none" class="en">ABOUT</a></li>
+            <li data-id="bespoke" class="hover"><a href="https://en.eastern-edition.com/brand/philosophy.html#none" class="en">BESPOKE</a></li>
+            <li><a href="https://en.eastern-edition.com/brand/store.html" class="en">STORE</a></li>
+            <li><a href="https://en.eastern-edition.com/board/urgency/urgency.html" class="en">CONTACT</a></li>
+            <!-- <li><a href="/customer_service.html">SERVICE</a></li> -->
+            <!-- <li data-id="private" class="hover"><a href="">PRIVATE</a></li> -->
+        </ul>
+        <ul class="right">
+            <li class="xans-element- xans-layout xans-layout-statelogoff "><a href="https://en.eastern-edition.com/myshop/index.html" class="en">Login</a>
+</li>
+                        <li class="search"><a href="https://en.eastern-edition.com/brand/philosophy.html#" class="en enn"><img src="./EASTERN EDITION_files/h-search.png"></a></li>
+            <li class="xans-element- xans-layout xans-layout-orderbasketcount cart "><a href="https://en.eastern-edition.com/order/basket.html" class="en enn"><img src="./EASTERN EDITION_files/h-cart.png"><span class="count displaynone en enn">0</span></a>
+</li>
+            <li class="global"><a class="en enn"><img src="./EASTERN EDITION_files/h-global.png" alt="Global Icon"></a></li>
+        </ul>
+    </div>
+
+    <!-- product hover-->
+    <div class="header-box hover" id="product">
+        <div class="l-b">
+            <h2 class="en">BY CATEGORY</h2>
+            <div class="product-menu-list-2">
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=142" class="en">All</a></li>
+            </div>
+            <div class="product-menu-list modi grid">
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=134" class="en">Sofa</a></li>
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=131" class="en">Tea Table</a></li>  
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=136" class="en">Side Table</a></li>                      
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=165" class="en">Dining Table</a></li>
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=171" class="en">Dining Chair</a></li>
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=173" class="en">Lounge Chair</a></li>
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=174" class="en">Stool</a></li>
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=175" class="en">Bench</a></li>
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=133" class="en">Desk</a></li>
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=135" class="en">Bed</a></li>
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=137" class="en">Storage</a></li>
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=138" class="en">Etc</a></li>
+            </div>
+        </div>
+        <div class="l-b">
+            <h2 class="en">BY SPACE</h2>
+            <div class="product-menu-list">
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=148" class="en">Lounge</a></li>
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=149" class="en">Dining</a></li>
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=150" class="en">Office</a></li>
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=151" class="en">Bedroom</a></li>
+            </div>
+        </div>
+        <div class="l-b">
+            <h2 class="en">TRACE BY EEF</h2>
+            <div class="product-menu-list">
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=180" style="font-weight: 700; letter-spacing: 0.03em;" class="en">Editions</a></li>
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=152" class="en">Ceramic cup</a></li>
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=153" class="en">EEF Fragrance</a></li>
+                <!--<li><a href="/product/list.html?cate_no=154">With Sinang</a></li>-->
+            </div>
+        </div>
+    </div>
+
+    <!-- bespoke hover -->
+    <div class="header-box hover" id="bespoke">
+        <div class="l-b bnr">
+            <h2 class="en">BESPOKE SOLUTION</h2>
+            <div class="img-box">
+                <a href="https://en.eastern-edition.com/bespoke/process.html" class="en enn"><img src="./EASTERN EDITION_files/menu-bespoke-1.jpg"></a>
+            </div>
+        </div>
+        <div class="l-b bnr">
+            <h2 class="en">MATERIALS</h2>
+            <div class="img-box">
+                <a href="https://en.eastern-edition.com/bespoke/materials.html" class="en enn"><img src="./EASTERN EDITION_files/menu-bespoke-2.jpg"></a>
+            </div>
+        </div>
+        <div class="l-b bnr"></div>
+    </div>
+
+    <!-- about hover -->
+    <div class="header-box hover" id="about">
+        <div class="l-b">
+            <h2 class="en"><a href="https://en.eastern-edition.com/brand/philosophy.html" class="en">PHILOSOPHY</a></h2>
+        </div>
+        <div class="l-b">
+            <h2 class="en"><a href="https://en.eastern-edition.com/archive/main.html" class="en">ARCHIVE</a></h2>
+            <div class="product-menu-list">
+                <li><a href="https://en.eastern-edition.com/archive/list.html?cate_no=116" class="en">Press</a></li>
+                <li><a href="https://en.eastern-edition.com/archive/list.html?cate_no=117" class="en">Exhibition</a></li>
+                <li><a href="https://en.eastern-edition.com/archive/list.html?cate_no=118" class="en">Collaboration</a></li>
+            </div>
+        </div>
+        <div class="l-b">
+            <h2 class="en"><a href="https://en.eastern-edition.com/about/campaign.html" class="en">BRAND CAMPAIGN</a></h2>
+            <div class="product-menu-list">
+                <li><a href="https://en.eastern-edition.com/dansoon.html" class="en">Dansoon</a></li>
+                <li><a href="https://www.youtube.com/watch?v=tTCTwJKxVfI&amp;t=14s" class="en">Art furniture</a></li>
+                <li><a href="https://en.eastern-edition.com/page-2.html" class="en">Spatial scent</a></li>
+                <li><a href="https://en.eastern-edition.com/page.html" class="en">Ceramic cup</a></li>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="search-box" class="pc_header ">
+    <div class="delete"></div>
+    <form id="searchBarForm" name="" action="https://en.eastern-edition.com/product/search.html" method="get" target="_self" enctype="multipart/form-data">
+<input id="banner_action" name="banner_action" value="" type="hidden"><div class="xans-element- xans-layout xans-layout-searchheader "><!--
+			$product_page=/product/detail.html
+			$category_page=/product/list.html	
+		-->
+
+        <input id="keyword" name="keyword" fw-filter="" fw-label="검색어" fw-msg="" class="inputTypeText" placeholder="SEARCH" onmousedown="SEARCH_BANNER.clickSearchForm(this)" value="" type="text">        
+<!--<input type="image" id="icon-s" src="/web/upload/epblossom/SVG/search-b.svg" alt="검색" onclick="SEARCH_BANNER.submitSearchBanner(this); return false;" />-->
+<ul class="autoDrop" id=""></ul>
+</div>
+</form></div>
+<div class="global-box">
+    <div class="delete"></div>
+    <div class="box">
+        <h2 class="en">Please select your language</h2>
+        <p>Your current language is English, you can change<br> your language selection from the list below.</p>
+        <a href="https://en.eastern-edition.com/" class="select en">English</a>
+        <!--<a href="https://eu.eastern-edition.com/">English(EUR)</a>-->
+        <a href="https://eastern-edition.co.kr/" class="en">Korean</a>
+    </div>
+</div>
+<div class="header-bg pc_header" style="display: none;"></div>
+
+<!--ㅡmobile-->
+<div id="header" class="mobile-header scroll">
+    <div class="left"> <a href="https://en.eastern-edition.com/" class="en enn"><img src="./EASTERN EDITION_files/logo-t.svg"></a></div>
+    <div class="right">
+        <!--<a href="">EN</a>-->
+        <div class="xans-element- xans-layout xans-layout-orderbasketcount cart "><a href="https://en.eastern-edition.com/order/basket.html" class="en enn"><img src="./EASTERN EDITION_files/cart_b.svg"><span class="count displaynone en enn">0</span></a>
+</div>
+        <div class="bar"><span class="en enn"></span></div>
+    </div>
+</div>
+<div id="header-box" class="mobile-header">
+    <!--<div class="delete"></div>-->
+    <div id="search-box">
+        <!--<div class="delete"></div>-->
+        <form id="searchBarForm" name="" action="https://en.eastern-edition.com/product/search.html" method="get" target="_self" enctype="multipart/form-data">
+<input id="banner_action" name="banner_action" value="" type="hidden"><div class="xans-element- xans-layout xans-layout-searchheader "><!--
+                $product_page=/product/detail.html
+                $category_page=/product/list.html	
+            -->
+
+            <input id="keyword" name="keyword" fw-filter="" fw-label="검색어" fw-msg="" class="inputTypeText" placeholder="SEARCH" onmousedown="SEARCH_BANNER.clickSearchForm(this)" value="" type="text"><input type="image" id="icon-s" src="./EASTERN EDITION_files/search-b.svg" alt="검색" onclick="SEARCH_BANNER.submitSearchBanner(this); return false;">
+
+            &nbsp;
+<ul class="autoDrop" id=""></ul>
+</div>
+</form>    </div>
+    <div class="header-top">
+        <h2 data-id="product" class="en">PRODUCTS</h2>
+        <h2 class="en"><a href="https://en.eastern-edition.com/project/list.html?cate_no=119" class="en">PROJECT</a></h2>
+        <h2 data-id="about" class="en">ABOUT</h2>
+        <h2 data-id="bespoke" class="en">BESPOKE</h2>
+        <h2 data-id="store" class="en"><a href="https://en.eastern-edition.com/brand/store.html" class="en">STORE</a></h2>
+        <h2 data-id="contact" class="en"><a href="https://en.eastern-edition.com/board/urgency/urgency.html" class="en">CONTACT</a></h2>
+    </div>
+    <div class="header-bottom">
+        <a href="https://en.eastern-edition.com/myshop/index.html" class="xans-element- xans-layout xans-layout-statelogoff ">로그인
+</a>
+        <a href="https://en.eastern-edition.com/order/basket.html">장바구니</a>
+        <a href="https://en.eastern-edition.com/board/urgency/urgency.html">고객 서비스</a>
+                <a class="global en">SHOP IN KR</a>
+    </div>
+   <!-- <div class="global-box">
+        <div class="box">
+            <div class="delete2"></div>
+            <h2>Please select your language</h2>
+            <p>현재 사이트 언어는 한국어로 설정되어 있습니다.<br>아래 목록에서 언어를 변경할 수 있습니다.</p>
+            <a href="https://en.eastern-edition.com/">English</a>
+            <!--<a href="https://eu.eastern-edition.com/">English(EUR)</a>-->
+            <!--<a href="https://eastern-edition.co.kr/" class="select">한국어</a>
+        </div>
+    </div>-->
+    <!-- product hover -->
+    <div class="header-part-2" id="product">
+        <div class="sub-head">
+            <div class="large-menu">PRODUCTS</div>
+            <div class="back en">BACK</div>
+        </div>
+        <!--
+        <div module="Layout_category" class="product-menu-list pr">
+            <a href="/product/list.html{$param}">{$name_or_img_tag}</a>
+            <a href="/product/list.html{$param}">{$name_or_img_tag}</a>
+        </div>
+        -->
+        <div class="l-b">
+            <h2 class="en">BY CATEGORY</h2>
+            <div class="product-menu-list">
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=142" class="en">All</a></li>
+                </div>
+            <div class="product-menu-list gird-column">
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=134" class="en">Sofa</a></li>
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=131" class="en">Tea Table</a></li>            
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=136" class="en">Side Table</a></li>                      
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=165" class="en">Dining Table</a></li>
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=132" class="en">Seating</a></li>
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=133" class="en">Desk</a></li>
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=135" class="en">Bed</a></li>
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=137" class="en">Storage</a></li>
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=138" class="en">Etc</a></li>
+            </div>
+        </div>
+        <div class="l-b">
+            <h2 class="en">BY SPACE</h2>
+            <ul class="product-menu-list">
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=148" class="en">Lounge</a></li>
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=149" class="en">Dining</a></li>
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=150" class="en">Office</a></li>
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=151" class="en">Bedroom</a></li>
+            </ul>
+        </div>
+        <div class="l-b">
+            <h2 class="en">TRACE BY EEF</h2>
+            <ul class="product-menu-list">
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=152" class="en">Ceramic cup</a></li>
+                <li><a href="https://en.eastern-edition.com/product/list.html?cate_no=153" class="en">EEF Fragrance</a></li>
+                <!--<li><a href="/product/list.html?cate_no=154">Sinang</a></li>-->
+            </ul>
+        </div>
+    </div>
+    <!-- about hover -->
+    <div class="header-part-2" id="about">
+        <div class="sub-head">
+            <div class="large-menu">ABOUT</div>
+            <div class="back en">BACK</div>
+        </div>
+        <div class="l-b">
+            <h2 class="en"><a href="https://en.eastern-edition.com/brand/philosophy.html" class="en">PHILOSOPHY</a></h2>
+        </div>
+        <div class="l-b">
+            <h2 class="en"><a href="https://en.eastern-edition.com/archive/main.html" class="en">ARCHIVE</a></h2>
+            <ul class="product-menu-list">
+                <li><a href="https://en.eastern-edition.com/archive/list.html?cate_no=116" class="en">Press</a></li>
+                <li><a href="https://en.eastern-edition.com/archive/list.html?cate_no=117" class="en">Exhibition</a></li>
+                <li><a href="https://en.eastern-edition.com/archive/list.html?cate_no=118" class="en">Collaboration</a></li>
+            </ul>
+        </div>
+        <div class="l-b">
+            <h2 class="en"><a href="https://en.eastern-edition.com/about/campaign.html" class="en">BRAND CAMPAIGN</a></h2>
+            <ul class="product-menu-list">
+                <li><a href="https://www.youtube.com/watch?v=tTCTwJKxVfI" class="en">Art furniture</a></li>
+                <li><a href="https://en.eastern-edition.com/page-2.html" class="en">Spatial scent</a></li>
+                <li><a href="https://en.eastern-edition.com/page.html" class="en">Ceramic cup</a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- bespoke hover -->
+    <div class="header-part-2" id="bespoke">
+        <div class="sub-head">
+            <div class="large-menu">BESPOKE</div>
+            <div class="back en">BACK</div>
+        </div>
+<!--        <div class="l-b bnr">
+            <h2>ALL BESPOKE</h2>
+        </div>-->
+        <div class="l-b bnr">
+            <h2 class="en">BEPOKE SOLUTION</h2>
+            <div class="img-box">
+                <a href="https://en.eastern-edition.com/bespoke/process.html" class="en enn"><img src="./EASTERN EDITION_files/menu-bespoke-1.jpg"></a>
+            </div>
+        </div>
+        <div class="l-b bnr">
+            <h2 class="en">MATERIALS</h2>
+            <div class="img-box">
+                <a href="https://en.eastern-edition.com/bespoke/materials.html" class="en enn"><img src="./EASTERN EDITION_files/menu-bespoke-2.jpg"></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+    
+<script>
+        setTimeout(function() {
+        $('a').each(function() {
+            if (isRTL($(this).text()))
+                $(this).addClass('en');
+        });
+        $('h2').each(function() {
+            if (isRTL($(this).text()))
+                $(this).addClass('en');
+        });
+        $('span').each(function() {
+            if (isRTL($(this).text()))
+                $(this).addClass('en');
+        });
+        $('h3').each(function() {
+            if (isRTL($(this).text()))
+                $(this).addClass('en');
+        });
+        $('p').each(function() {
+            if (isRTL($(this).text()))
+                $(this).addClass('en');
+        });
+        $('strong').each(function() {
+            if (isRTL($(this).text()))
+                $(this).addClass('en');
+        });
+
+        function isRTL(str) {
+            return /^[a-zA-Z0-9 ,]*$/.test(str);
+        }
+    }, 5)
+
+    setTimeout(function() {
+        $('a').each(function() {
+            if (isRTL($(this).text()))
+                $(this).addClass('enn');
+        });
+        $('h2').each(function() {
+            if (isRTL($(this).text()))
+                $(this).addClass('enn');
+        });
+        $('span').each(function() {
+            if (isRTL($(this).text()))
+                $(this).addClass('enn');
+        });
+        $('h3').each(function() {
+            if (isRTL($(this).text()))
+                $(this).addClass('enn');
+        });
+        $('p').each(function() {
+            if (isRTL($(this).text()))
+                $(this).addClass('enn');
+        });
+        $('strong').each(function() {
+            if (isRTL($(this).text()))
+                $(this).addClass('enn');
+        });
+
+        function isRTL(str) {
+            return /^(\(?\+?[0-9 ,]*\)?)?[0-9_\- \(\)]*$/.test(str);
+        }
+    }, 5.5)
+    
+    // 검색 버튼 클릭 시
+$('.search a').click(function(e) {
+    e.preventDefault();
+    $('#search-box').addClass('open');
+    $('#header-pc').addClass('search-active');
+});
+
+// 검색창 닫기 버튼 클릭 시
+$('#search-box .delete').click(function() {
+    $('#search-box').removeClass('open');
+    $('#header-pc').removeClass('search-active');
+});
+</script>
+        <div id="container" class="main">
+            
+
+<div id="philosophy">
+    <div class="part-1 pa img-part">
+        <img src="./EASTERN EDITION_files/PHILOSOPHY-1.jpg">
+        &nbsp;<div class="txt-box">
+            <h2 class="en">A Contemporary Viewpoint on Heritage</h2>
+            <p>시간이 흘러도 변하지 않는 새로운 가치</p>        
+        </div>
+    </div>
+    <div class="part-1 video-wrap">
+        <div class="part-video-1">
+            <iframe src="./EASTERN EDITION_files/977430404.html" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="24.06-환경의날"></iframe>
+        </div>
+    </div>
+    <div class="part-2 pa txt-part">
+        <div class="l-b">
+            <div class="en part-tit en">ABOUT US</div>
+            <p class="en">Eastern Edition is a brand that draws inspiration from the intrinsic aesthetics and traditional crafts of Korea. We aim to transcend meaningless ornamentation and convey a philosophy imbued with essential beauty and authenticity. Based on the theme of "technique without technique," Eastern Edition seeks to capture the profound beauty found at the intersection of human touch and nature, while striving for sustainability. We aim to become a powerful focal point within your space.<br><br>Through our furniture, which involves extensive research into the profound properties of materials such as wood, stone, and iron, and offers a contemporary reinterpretation of historically rich lifestyles, we invite you to experience a beauty that is both serious and deep.</p>
+            <p>한국 본연의 미학과 전통 공예로부터 영감을 찾는 브랜드인 이스턴에디션은 의미 없는 장식성으로부터 벗어나 본질적인 아름다움과 진성성이 담긴 철학을 이야기하고자 합니다. 무기교의 기교란 주제를 바탕으로 사람의 손과 자연이 만나는 접점의 깊이 있는 아름다움을 바라보며 지속 가능함을 지향하는 이스턴에디션은 공간 속 힘있는 중심이 되어줄 것입니다.
+            <br><br>나무와 돌 그리고 철과 같은 소재들의 깊은 물성에 대한 연구와 역사가 담긴 라이프 스타일에 대한 동시대적인 재해석이 담긴 가구를 통해 진중하고 깊이 있는 아름다움을 만나보시길 바랍니다.</p>
+        </div>
+    </div>
+    <div class="part-3 pa img-part">
+        <div class="l-b">
+            <img src="./EASTERN EDITION_files/PHILOSOPHY-3-PC.jpg">
+            &nbsp;<div class="txt-box">
+                <h2 class="en">Authentic Craftmanship</h2>
+                <p>자연으로부터 온 소재의 물성이 가진 본질과 전통에 대한 동시대적 해석으로 의미있는 아름다움</p>                      
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="part-4 video-wrap">
+            <div class="part-video-2">
+                <iframe src="./EASTERN EDITION_files/977405951.html" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="24.06-환경의날"></iframe>
+            </div>
+        </div>
+        <div class="part-4 pa img-part img-part">
+            <div class="l-b">
+                <img src="./EASTERN EDITION_files/PHILOSOPHY-5.jpg">
+                &nbsp;<div class="txt-box">
+                    <h2 class="en">Modern Lifestyle</h2>
+                <p>전통가구의 미학과 제작기법에 현대의 기술을 접목하여 인체공학적 편안함 제공</p>      
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="part-5 pa txt-part">
+        <div class="l-b">
+            <div class="en part-tit">CREATIVE DIRECTOR</div>
+            <div class="row">
+                <div class="img-wrap">
+	                <img src="./EASTERN EDITION_files/PHILOSOPHY-6.jpg"> 
+                &nbsp;</div>
+                <div class="txt-wrap">
+                     <p class="en">“Eastern Edition hopes to be a timeless example of a contemporary lifestyle brand, showcasing a balance between deep roots of tradition and modern lifestyles.”</p>
+                    <p>“나에게 ‘동양’은 언제나 흥미롭고, 알면 알수록 더 새로운 탐구 대상이다. 한국을 넘어 동양에서 비롯된 미학을 예술품 같은 ‘에디션’으로 선보이겠다는 신념을 이름에 담았다.”</p>      
+                    <p class="en name">-TEO YANG</p>
+                </div>
+            </div>
+            <ul>
+                <li class="en">Phaidon Press: "By Design: The World's Best<br>Contemporary Interior Designers". </li>
+                <li class="en">Architectural Digest: "AD1 00".</li>
+                <li class="en">Teoyang Studio established.</li>
+                <li class="en">Marcel Wanders Studio: exclusive designer.</li>
+                <li class="en">Art Center College of Design: environmental design.</li>
+                <li class="en">School of the Art Institute of Chicago: Interior Architecture.</li>
+            </ul>
+        </div>
+    </div>
+    <div class="part-6 pa img-part">
+        <div class="l-b">
+            <img src="./EASTERN EDITION_files/PHILOSOPHY-7-1.jpg">
+            &nbsp;<div class="txt-box">
+                <h2 class="en">MADE IN KOREA</h2>
+                <p>전통 공예적 요소를 살린 섬세한 디테일 하나하나 신뢰할 수 있는 품질을 만들어 내고 있습니다.</p>      
+            </div>
+        </div>
+    </div>
+    <div class="part-7 pa txt-part">
+        <div class="l-b">
+            <div class="en part-tit">OUR STORY</div>
+            <p class="en">EASTERN EDITION presents designs that unravel motifs drawn from Korean nature and modern aesthetics. We move towards creating a timeless, contemporary brand to become a platform that exhibits Korea's deep-rooted heritage in a new way. Every piece of furniture is crafted with a narrative, sharing a unique story of its own.</p>
+            <p>이스턴 에디션은 한국의 자연과 물성들이 주는 영감을 현대적 미학으로 풀어낸 디자인을 선보이고자 합니다. 깊이 있는 과거를 동시대적으로 풀어낸 브랜드 미학은 시간이 흘러도 변하지 않는 새로운 가치로 나아가며, 각 제품은 고유의 스토리를 담고 있는 하나의 작품으로 완성되기를 바랍니다. 
+            <br><br>뿌리 깊은 한국의 유산을 풀어내는 이스턴에디션은 시대와 함께 발맞추는 현대적인 브랜드를 만들기 위해 나아갑니다. 그들만의 독자적인 스토리를 공유하고 각각의 가구를 소개합니다.</p>
+           </div>
+        <div class="square-wrap">
+            <div class="square">
+                <img src="./EASTERN EDITION_files/PHILOSOPHY-8.jpg">
+                &nbsp;<p class="en">TIMELESS</p>
+            </div>
+            <div class="square">
+                <img src="./EASTERN EDITION_files/PHILOSOPHY-8-2.jpg">
+                &nbsp;<p class="en">NATURAL</p>
+            </div>
+            <div class="square">
+                <img src="./EASTERN EDITION_files/PHILOSOPHY-8-3.jpg">
+                &nbsp;<p class="en">INTENTIONAL</p>
+            </div>
+            <div class="square">
+                <img src="./EASTERN EDITION_files/PHILOSOPHY-8-4.jpg">
+                &nbsp;<p class="en">BALANCED</p>
+            </div>
+        </div>
+    </div>
+    
+</div>
+<script>
+    $("#brand-nav a:last-child").text("PHILOSOPHY");
+    $("#philosophy-bottom h2").addClass("en");
+        
+        
+
+</script>
+ 
+        </div> 
+        <div id="footer">
+    <div class="top-box">
+        <div class="logo">
+     
+        <div class="logoo"><img src="./EASTERN EDITION_files/footer_logo.png"></div>           
+            <link rel="stylesheet" href="./EASTERN EDITION_files/header.html">
+        <div id="stb_subscribe"> 
+            <form action="https://stibee.com/api/v1.0/lists/cgl2gEtN5teKfLaCZjYBoGwP5xESHg==/public/subscribers" method="POST" target="_blank" accept-charset="utf-8" class="stb_form" name="stb_subscribe_form" id="stb_subscribe_form" novalidate="" data-stb-init="init"> <h1 class="stb_form_title">NEWSLETTER</h1>
+            <fieldset class="stb_form_set"> <label for="stb_email" class="stb_form_set_label"> SUBSCRIBE TO OUR NEWSLETTER<span class="stb_asterisk">*</span> </label> <input type="text" class="stb_form_set_input" id="stb_email" name="email" required="required"> &nbsp;<div class="stb_form_msg_error" id="stb_email_error"></div> </fieldset>
+            <div class="stb_form_policy"> <label> <input type="checkbox" id="stb_policy" value="stb_policy_true"> &nbsp;<span>*</span><button id="stb_form_modal_open" data-modal="stb_form_policy_modal" class="stb_form_modal_open_btn" type="button">Personal information</button> collection and usage agreement.</label> 
+                <div class="stb_form_msg_error" id="stb_policy_error"></div> <div class="stb_form_modal stb_form_policy_text blind" id="stb_form_policy_modal"> <div class="stb_form_modal_body">
+                <h1 class="stb_form_modal_title"> 개인정보 수집 및 이용 </h1> <div class="stb_form_modal_text">뉴스레터 발송을 위한 최소한의 개인정보를 수집하고 이용합니다. 수집된 정보는 발송 외 다른 목적으로 이용되지 않으며, 서비스가 종료되거나 구독을 해지할 경우 즉시 파기됩니다.</div> 
+                <div class="stb_form_modal_btn"> <button id="stb_form_modal_close" class="stb_form_modal_close_btn" data-modal="stb_form_policy_modal" type="button">Close</button> </div> 
+                </div> <div class="stb_form_modal_bg" id="stb_form_modal_bg"></div> </div> </div>
+                <div class="stb_form_result" id="stb_form_result"> </div>
+                <fieldset class="stb_form_set_submit"> <button type="submit" class="stb_form_submit_button" id="stb_form_submit_button" style="background-color: #131313; border: 1px solid #e6e6e6; color: #fff;">SUBSCRIBE</button> </fieldset> </form> </div> </div> 
+        <script type="text/javascript" src="./EASTERN EDITION_files/stb_subscribe_form.js.download"></script>
+    
+  
+        <div class="f-f">
+            <h2 class="en">CONTACT</h2>
+            <div class="footer-box">
+                <a href="https://en.eastern-edition.com/customer_service.html">T. 070. 8129. 1111</a>
+                <a href="https://en.eastern-edition.com/customer_service_mail.html">E. contact@eastern-edition.com</a>
+                <div class="icon">
+                    <a href="https://www.instagram.com/easternedition/" target="_blank" class="en enn"><img src="./EASTERN EDITION_files/instagram.svg"></a>
+                    <a href="http://pf.kakao.com/_xcBcSs" target="_blank" class="en enn"><img src="./EASTERN EDITION_files/kakao.svg"></a>
+                    <a href="https://www.pinterest.co.kr/easternedition/" target="_blank" class="en enn"><img src="./EASTERN EDITION_files/pinterest.svg"></a>
+                    <a href="https://www.youtube.com/@EASTERNEDITION" target="_blank" class="en enn"><img src="./EASTERN EDITION_files/youtube.svg"></a>
+                </div>
+            </div>
+        </div>
+        <div class="f-f">
+            <h2 class="en">PRODUCTS</h2>
+            <div class="footer-box">            
+                <a href="https://en.eastern-edition.com/product/list.html?cate_no=142" class="en">By Category</a>
+                <a href="https://en.eastern-edition.com/product/list.html?cate_no=148" class="en">Lounge</a>
+                <a href="https://en.eastern-edition.com/product/list.html?cate_no=149" class="en">Dining </a>
+                <a href="https://en.eastern-edition.com/product/list.html?cate_no=150" class="en">Office</a>
+                <a href="https://en.eastern-edition.com/product/list.html?cate_no=151" class="en">Bed Room</a>
+            </div>
+        </div>
+        <div class="f-f">
+            <h2 class="en">CLIENT SERVICE</h2>
+            <div class="footer-box">
+                <a href="https://en.eastern-edition.com/board/free/list.html?board_no=3" class="en">FAQ</a>
+                <a href="https://en.eastern-edition.com/board/urgency/urgency.html" class="en">Contact</a>
+                <a href="https://maps.app.goo.gl/NecoDRemFa9MV1PG8" class="en">Location</a>
+            </div>
+        </div>
+        <div class="f-f">
+            <h2 class="en">LEGAL INFO</h2>
+            <div class="footer-box">
+                <a href="https://en.eastern-edition.com/member/privacy.html" class="en">Privacy Policy</a>
+                <a href="https://en.eastern-edition.com/member/mall_agreement.html" class="en">Terms of Use</a>
+                <a href="https://en.eastern-edition.com/shopinfo/guide.html" class="en">Information Use</a>
+            </div>
+        </div>
+    </div>
+    
+    <div>
+
+    <p class="bottom-box">
+        COMPANY: Eastern Edition Co., Ltd. OWNER: Daesun Im CPO: Hadley Hong ADDRESS: 17, Eonju-ro 133-gil, Gangnam-gu, Seoul, KR 070.8129.1111<br>
+        BUSINESS LICENSE: 676-86-02435 MAIL ORDER LICENSE: No. 2022-Seoul Gangnam-01540 E-MAIL: contact@eastern-edition.com<br><br>
+        <span>ⓒ EASTERNEDITION All rights reserved.</span>
+    </p>
+    </div>
+
+        
+<!--
+<div style="position: fixed;top: 0;left: 50%;width: 1px;height: 100%;background: #000;transform: translate(-50%,0);z-index: 9999;"></div>
+-->
+    
+<!-- 참고: 결제를 위한 필수 영역 -->
+<div id="progressPaybar" style="display:none;">
+    <div id="progressPaybarBackground" class="layerProgress"></div>
+    <div id="progressPaybarView">
+        <div class="box">
+            <p class="graph">
+                <span class="en enn"><img src="./EASTERN EDITION_files/txt_progress.gif" alt="현재 결제가 진행중입니다."></span>
+                <span class="en enn"><img src="./EASTERN EDITION_files/img_loading.gif" alt=""></span>
+            </p>
+            <p class="txt">
+                본 결제 창은 결제완료 후 자동으로 닫히며,결제 진행 중에 본 결제 창을 닫으시면<br>
+                주문이 되지 않으니 결제 완료 될 때 까지 닫지 마시기 바랍니다.
+            </p>
+        </div>
+    </div>
+</div>
+<!-- //참고 -->
+
+        <div class="fix-btn" style="display: block;">
+            	<div class="fix-top circle"><span class="en">top</span></div>
+                <div class="fix-bottom circle"><span class="en">bottom</span></div>
+            </div>
+    </div> 
+<script>
+    var ht = null;
+    (function(id, scriptSrc, callback) {
+        var d = document,
+            tagName = 'script',
+            $script = d.createElement(tagName),
+            $element = d.getElementsByTagName(tagName)[0];
+
+        $script.id = id;
+        $script.async = true;
+        $script.src = scriptSrc;
+
+        if (callback) { $script.addEventListener('load', function (e) { callback(null, e); }, false); }
+        $element.parentNode.insertBefore($script, $element);
+    })('happytalkSDK', 'https://chat-static.happytalkio.com/sdk/happytalk.chat.v2.min.js', function() {
+        ht = new Happytalk({
+          siteId: '4000003473',
+          siteName: '이스턴에디션',
+          categoryId: '181082',
+          divisionId: '181083'
+      });
+    });
+    
+    $(window).scroll(function() {
+         //스크롤 시 fix-btn 노출
+         if($(this).scrollTop() > 10){
+         	$('.fix-btn').fadeIn()
+            $('#header').addClass('scroll');
+         }else {
+             $('.fix-btn').fadeOut()
+             $('#header').removeClass('scroll');
+         }
+     });
+    
+    // fix-btn 클릭시
+     $(".fix-top").click(function() {
+		$('html,body').animate({
+			scrollTop : 0 
+		}, 400); 
+		return false;
+	});
+    $('.fix-bottom').click(function() {
+        $('html, body').animate({
+            scrollTop: $(document).height()
+        }, 400);
+        return false;
+    });
+</script>
+</div><span itemscope="" itemtype="https://schema.org/Organization">
+<link itemprop="url" href="https://en.eastern-edition.com/">
+</span>
+<script type="text/javascript" src="./EASTERN EDITION_files/cid.generate.js.download"></script>
+<script>        (function (i, s, o, g) {
+            var a = s.createElement(o), m = s.getElementsByTagName(o)[0];
+            var initialized = false;
+            var interval = null;
+
+            function safeInit() {
+              if (initialized) return;
+              if (typeof i.initCaWebAnalytics === 'function') {
+                try {
+                  i.initCaWebAnalytics({"mid":"eichjay","stype":"e","domain":"","shop_no":2,"lang":"en_US","mobile_flag":"F","send_endpoint":"https://ca-log.cafe24data.com","path_role":"ETC"});
+                  initialized = true;
+                } finally {
+                  if (interval) clearInterval(interval);
+                  a.onload = a.onreadystatechange = a.onerror = null;
+                }
+              }
+            }
+
+            a.onload = a.onreadystatechange = function () {
+              if (!a.readyState || a.readyState === 'loaded' || a.readyState === 'complete') {
+                safeInit();
+              }
+            };
+
+            a.onerror = function () {
+              if (interval) { clearInterval(interval); interval = null; }
+              a.onload = a.onreadystatechange = a.onerror = null;
+            };
+
+            interval = setInterval(safeInit, 200);
+            setTimeout(function () {
+              if (interval) { clearInterval(interval); interval = null; }
+            }, 10000);
+
+            safeInit();
+
+            a.async = 1;
+            a.setAttribute('crossorigin', 'anonymous');
+            a.src = g;
+            m.parentNode.insertBefore(a, m);
+        })(window, document, 'script', "//optimizer.poxo.com/ca2/analytics.js?v=20260805");</script>
+<script type="text/javascript" src="./EASTERN EDITION_files/i18n.php" charset="utf-8"></script>
+
+<script src="./EASTERN EDITION_files/optimizer(1).php"></script><script src="./EASTERN EDITION_files/optimizer_user(1).php"></script>
+<script type="text/javascript">
+var sIsFrontDesignChangeRequired = 'F';
+var sYtshopping = 'F';
+var sIsYoutubeShops = 'F';
+var sIsValidChRef = 'F';
+var sChRef = '';
+var sIsDropshipping = 'F';
+if (sIsValidChRef === 'T') {
+sessionStorage.setItem('ch_ref', sChRef);
+}
+// ch_ref 존재 여부 체크
+CAFE24.hasChRef = function() {
+if (sIsValidChRef === 'T' && sessionStorage.getItem('ch_ref')) {
+return true;
+}
+return false;
+}
+// ch_ref 데이터 조회
+CAFE24.getChRefData = function() {
+if (sIsValidChRef === 'T') {
+return sessionStorage.getItem('ch_ref');
+}
+}
+// 프론트 디자인 변경이 필요한지 여부 반환
+CAFE24.checkChannelUI = function() {
+// [ECHOSTING-598429] 드롭쉬핑은 항상 전체 UI 노출
+if (sIsDropshipping === 'T') {
+return false;
+}
+if ((sIsFrontDesignChangeRequired === 'T' && sessionStorage.getItem('ch_ref')) || sIsYoutubeShops === 'T') {
+return true;
+} else {
+return false;
+}
+}
+// 파라미터에 ch_ref 추가
+CAFE24.attachChRef = function(sUrl) {
+if (sUrl) {
+var sChRef = CAFE24.getChRefData();
+if (sChRef) {
+var sSeparator = (sUrl.includes('?')) ? '&' : '?';
+sUrl += sSeparator + 'ch_ref=' + sChRef;
+}
+}
+return sUrl;
+}
+var sIsCheckout = 'F';
+var sCheckoutToken = '';
+if (sIsCheckout === 'T') {
+sessionStorage.setItem('checkoutToken', sCheckoutToken);
+} else {
+sessionStorage.removeItem('checkoutToken');
+}
+CAFE24.getCheckoutToken = function() {
+if (sIsCheckout === 'T') {
+return sessionStorage.getItem('checkoutToken');
+}
+}
+CAFE24.attachCheckoutParam = function(sUrl) {
+if (sUrl) {
+var sCheckoutToken = CAFE24.getCheckoutToken();
+if (sCheckoutToken) {
+var sSeparator = (sUrl.includes('?')) ? '&' : '?';
+sUrl += sSeparator + 'checkoutToken=' + sCheckoutToken;
+}
+}
+return sUrl;
+}
+CAFE24.MOBILE_WEB = false; var mobileWeb = CAFE24.MOBILE_WEB;
+try {
+var isUseLoginKeepingSubmit = false;
+// isSeqNoKeyExpiretime
+function isSeqNoKeyExpiretime(iExpiretime)
+{
+var sDate = new Date();
+var iNow = Math.floor(sDate.getTime() / 1000);
+// 유효시간 확인
+if (iExpiretime > iNow) {
+return false;
+}
+return true;
+}
+function isUseLoginKeeping()
+{
+// 디바이스 확인
+if (EC_MOBILE_DEVICE === false) {
+return;
+}
+// 로그인 여부
+var isLogin = document.cookie.match(/(?:^| |;)iscache=F/) ? true : false
+if (isLogin) {
+return;
+}
+var sLoginKeepingInfo = localStorage.getItem('use_login_keeping_info');
+var iSeqnoExpiretime;
+var iSeqNoKey;
+if (sLoginKeepingInfo == null) {
+iSeqnoExpiretime = localStorage.getItem('seq_no_key_expiretime');
+iSeqNoKey = localStorage.getItem('seq_no_key');
+// 유효시간, key 값 확인
+if (iSeqnoExpiretime === null || iSeqNoKey === null) {
+return;
+}
+} else {
+var oLoginKeepingInfo = JSON.parse(sLoginKeepingInfo);
+iSeqNoKey = oLoginKeepingInfo.seq_no_key;
+iSeqnoExpiretime = oLoginKeepingInfo.seq_no_key_expiretime;
+if (isNaN(iSeqNoKey) === true || isNaN(iSeqnoExpiretime) === true) {
+return;
+}
+}
+if (isSeqNoKeyExpiretime(iSeqnoExpiretime) === false) {
+return;
+}
+useLoginKeepingSubmit();
+}
+function findGetParamValue(paramKey)
+{
+var result = null,
+tmp = [];
+location.search.substr(1).split('&').forEach(function (item) {
+tmp = item.split('=');
+if (tmp[0] === paramKey) result = decodeURIComponent(tmp[1]);
+});
+return result;
+}
+function useLoginKeepingSubmit()
+{
+var iSeqnoExpiretime;
+var iSeqNoKey;
+var sUseLoginKeepingIp;
+var sLoginKeepingInfo = localStorage.getItem('use_login_keeping_info');
+if (sLoginKeepingInfo == null) {
+iSeqnoExpiretime = localStorage.getItem('seq_no_key_expiretime');
+iSeqNoKey = localStorage.getItem('seq_no_key');
+} else {
+var oLoginKeepingInfo = JSON.parse(sLoginKeepingInfo);
+iSeqNoKey = oLoginKeepingInfo.seq_no_key;
+iSeqnoExpiretime = oLoginKeepingInfo.seq_no_key_expiretime;
+sUseLoginKeepingIp = oLoginKeepingInfo.use_login_keeping_ip;
+}
+var oForm = document.createElement('form');
+oForm.method = 'post';
+oForm.action = '/exec/front/member/LoginKeeping';
+document.body.appendChild(oForm);
+var oSeqNoObj = document.createElement('input');
+oSeqNoObj.name = 'seq_no_key';
+oSeqNoObj.type = 'hidden';
+oSeqNoObj.value = iSeqNoKey;
+oForm.appendChild(oSeqNoObj);
+oSeqNoObj = document.createElement('input');
+oSeqNoObj.name = 'seq_no_key_expiretime';
+oSeqNoObj.type = 'hidden';
+oSeqNoObj.value = iSeqnoExpiretime;
+oForm.appendChild(oSeqNoObj);
+var returnUrl = findGetParamValue('returnUrl');
+if (returnUrl == '' || returnUrl == null) {
+returnUrl = location.pathname + location.search;
+}
+oSeqNoObj = document.createElement('input');
+oSeqNoObj.name = 'returnUrl';
+oSeqNoObj.type = 'hidden';
+oSeqNoObj.value = returnUrl;
+oForm.appendChild(oSeqNoObj);
+if (sUseLoginKeepingIp != undefined) {
+oSeqNoObj = document.createElement('input');
+oSeqNoObj.name = 'use_login_keeping_ip';
+oSeqNoObj.type = 'hidden';
+oSeqNoObj.value = sUseLoginKeepingIp;
+oForm.appendChild(oSeqNoObj);
+}
+oForm.submit();
+isUseLoginKeepingSubmit = true;
+}
+isUseLoginKeeping();
+} catch(e) {
+}
+var bUseElastic = false;
+var sSearchBannerUseFlag = 'F';
+var bUseElastic = false;
+var aLogData = {"log_server1":"eclog2-181.cafe24.com","log_server2":"eclog2-181.cafe24.com","mid":"eichjay","stype":"e","domain":"","shop_no":2,"lang":"en_US","ver":2,"hash":"096af0e4259845cac126ca063f8d0285","ca":"cfa-js.cafe24.com\/cfa.js","etc":"","mobile_flag":"F"};
+var sMileageName = 'Reward Points';
+var sMileageUnit = '＄[:PRICE:]';
+var sDepositName = 'Store Credits';
+var sDepositUnit = '＄';
+CAFE24.SHOP_CURRENCY_INFO = {"2":{"aShopCurrencyInfo":{"currency_code":"USD","currency_no":"840","currency_symbol":"$","currency_name":"United States dollar","currency_desc":"$ \ub2ec\ub7ec (\ubbf8\uad6d)","decimal_place":2,"round_method_type":"R"},"aShopSubCurrencyInfo":null,"aBaseCurrencyInfo":{"currency_code":"KRW","currency_no":"410","currency_symbol":"\uffe6","currency_name":"South Korean won","currency_desc":"\uffe6 \uc6d0 (\ud55c\uad6d)","decimal_place":0,"round_method_type":"F"},"fExchangeRate":1300,"fExchangeSubRate":null,"aFrontCurrencyFormat":{"head":"&#36;","tail":""},"aFrontSubCurrencyFormat":{"head":"","tail":""}}}; var SHOP_CURRENCY_INFO = CAFE24.SHOP_CURRENCY_INFO;
+CAFE24.APPSCRIPT_ASSIGN_DATA = CAFE24.APPSCRIPT_ASSIGN_DATA || [{'src':'https://calendar-app.cafe24.com/openapi/inject.js?vs=20240914032605.1&client_id=A8RQp67UIt9nBlqvThz2jC'},{'src':'https://eastern-edition.com/web/upload/appfiles/AIFBrluHGdhkEsW6ewuLoA/d09072292b9b882e53f8256ea3e45a81.js?vs=20260805180517.1&client_id=AIFBrluHGdhkEsW6ewuLoA'}];
+CAFE24.APPSCRIPT_SDK_DATA = CAFE24.APPSCRIPT_SDK_DATA || ['application','order','product','store','supply','category','collection','customer','notification','personal','privacy','promotion','community','shipping','design','translation'];
+var EC_APPSCRIPT_ASSIGN_DATA = CAFE24.getDeprecatedNamespace('EC_APPSCRIPT_ASSIGN_DATA');
+var EC_APPSCRIPT_SDK_DATA = CAFE24.getDeprecatedNamespace('EC_APPSCRIPT_SDK_DATA');
+</script>
+
+<iframe src="./EASTERN EDITION_files/saved_resource.html" id="log_realtime" style="display: none;"></iframe><div id="modalBackpanel"></div><div id="modalContainer">
+    <iframe id="modalContent" scroll="0" scrolling="no" frameborder="0" src="./EASTERN EDITION_files/saved_resource(1).html"></iframe>
+</div><script src="./EASTERN EDITION_files/d09072292b9b882e53f8256ea3e45a81.js.download"></script><script src="./EASTERN EDITION_files/inject.js.download"></script><iframe id="HappytalkIframe" src="./EASTERN EDITION_files/button.html" allowtransparency="true" frameborder="0" title="채팅상담" tabindex="0" style="color-scheme: light; margin: 0px; z-index: 999999999; width: 74px; height: 74px; position: fixed; left: auto; right: 90px; bottom: 19px;"></iframe></body></html>
